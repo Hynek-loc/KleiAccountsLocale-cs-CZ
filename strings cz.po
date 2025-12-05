@@ -1,0 +1,2702 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: klei-accounts\n"
+"Report-Msgid-Bugs-To: support@kleientertainment.com\n"
+"POT-Creation-Date: 2018-05-24 11:14-0700\n"
+"PO-Revision-Date: 2025-12-05 17:53+0100\n"
+"Last-Translator: Klei Entertainment <support@kleientertainment.com>\n"
+"Language-Team: English (https://accounts.klei.com/community-translations)\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Crowdin-Project: klei-accounts\n"
+"X-Crowdin-Project-ID: 401122\n"
+"X-Crowdin-Language: en\n"
+"X-Crowdin-File: strings.po\n"
+"X-Crowdin-File-ID: 0\n"
+
+#. i18n: keyword: Email
+msgid "Email"
+msgstr "Email"
+
+#. i18n: keyword: Loading
+msgid "Loading…"
+msgstr "Načítání..."
+
+#. i18n: keyword: Search
+msgid "Search"
+msgstr "Vyhledat"
+
+#. i18n: keyword: Select
+msgid "Select"
+msgstr "Vybrat"
+
+#. i18n: keyword: SaveChanges
+msgid "Save Changes"
+msgstr "Uložit Změny"
+
+#. i18n: keyword: SavingChanges
+msgid "Saving Changes…"
+msgstr "Ukládání Změn..."
+
+#. i18n: keyword: Expiration
+msgid "Expiration"
+msgstr "Expirace"
+
+#. i18n: keyword: Redirecting
+msgid "Redirecting…"
+msgstr "Přesměrování..."
+
+#. i18n: keyword: GoToPreviousPage
+msgid "Go Back"
+msgstr "Vrátit zpět"
+
+#. i18n: keyword: Copyright
+msgid "&copy; All Rights Reserved Klei Entertainment"
+msgstr "&copy; Všechna práva vyhrazena společností Klei Entertainment"
+
+#. i18n: keyword: Rewards
+msgid "Rewards"
+msgstr "Odměny"
+
+#. i18n: keyword: Transactions
+msgid "Transactions"
+msgstr "Transakce"
+
+#. i18n: keyword: Settings
+msgid "Settings"
+msgstr "Nastavení"
+
+#. i18n: keyword: Games
+msgid "Games"
+msgstr "Naše Hry"
+
+#. i18n: keyword: Betas
+msgid "Betas"
+msgstr "Betaverze"
+
+#. i18n: keyword: Language
+msgid "Language"
+msgstr "Jazyk"
+
+#. i18n: keyword: Support
+msgid "Support"
+msgstr "Podpora"
+
+#. i18n: keyword: VisitYourProfile
+msgid "Visit your Profile"
+msgstr "Na můj profil"
+
+#. i18n: keyword: January
+msgid "January"
+msgstr "Leden"
+
+#. i18n: keyword: February
+msgid "February"
+msgstr "Únor"
+
+#. i18n: keyword: March
+msgid "March"
+msgstr "Březen"
+
+#. i18n: keyword: April
+msgid "April"
+msgstr "Duben"
+
+#. i18n: keyword: May
+msgid "May"
+msgstr "Květen"
+
+#. i18n: keyword: June
+msgid "June"
+msgstr "Červen"
+
+#. i18n: keyword: July
+msgid "July"
+msgstr "Červenec"
+
+#. i18n: keyword: August
+msgid "August"
+msgstr "Srpen"
+
+#. i18n: keyword: September
+msgid "September"
+msgstr "Září"
+
+#. i18n: keyword: October
+msgid "October"
+msgstr "Říjen"
+
+#. i18n: keyword: November
+msgid "November"
+msgstr "Listopad"
+
+#. i18n: keyword: December
+msgid "December"
+msgstr "Prosinec"
+
+#. i18n: keyword: Activate
+msgid "Activate"
+msgstr "Aktivovat"
+
+#. i18n: keyword: Activating
+msgid "Activating..."
+msgstr "Aktivace..."
+
+#. i18n: keyword: ActivateAccountTitle
+msgid "Activate Account"
+msgstr "Aktivovat Účet"
+
+#. i18n: keyword: ActivateAccountDescription
+msgid "Your Klei account was successfully created! Please complete the form to activate it and have access to additional features. You can also subscribe to our newsletter to receive information about your favorite game."
+msgstr "Váš účet Klei byl úspěšně založen! Vyplňte prosím formulář pro jeho aktivaci a získání přístupu k dalším funkcím. Můžete se také přihlásit k odběru našich novinek a dostávat tak informace o vaší oblíbené hře."
+
+#. i18n: keyword: Birthdate
+msgid "Date of birth"
+msgstr "Datum narození"
+
+#. i18n: keyword: NewsletterConsent
+msgid "I wish to sign-up for our newsletter"
+msgstr "Chci se přihlásit k odběru novinek"
+
+#. i18n: keyword: EULA
+msgid "I agree to the <a href=\"https://www.klei.com/games/dont-starve/terms-of-service\" target=\"_blank\" rel=\"noopener noreferrer\">EULA</a>"
+msgstr "Přijímám <a href=\"https://www.klei.com/games/dont-starve/terms-of-service\" target=\"_blank\" rel=\"noopener noreferrer\">EULA</a>"
+
+#. i18n: keyword: MustAcceptEULA
+msgid "EULA Must Be Accepted to Register. Please read our EULA and check the confirmation box to proceed."
+msgstr "Pro registraci je nutné přijmout smlouvu EULA. Přečtěte si prosím naši smlouvu EULA a zaškrtněte potvrzovací políčko, abyste mohli pokračovat."
+
+#. i18n: keyword: PrivacyPolicy
+msgid "By submitting this form, you are agreeing to our <a href=\"https://www.klei.com/privacy-policy\" target=\"_blank\" rel=\"noopener noreferrer\">Privacy Policy</a>."
+msgstr "Odesláním tohoto formuláře souhlasíte s našimi <a href=\"https://www.klei.com/privacy-policy\" target=\"_blank\" rel=\"noopener noreferrer\">Privacy Policy</a>."
+
+#. i18n: keyword: FillAccountDetails
+msgid "Fill your account details here:"
+msgstr "Vyplňte údaje o svém účtu zde:"
+
+#. i18n: keyword: SteamAccount
+msgid "Steam Account"
+msgstr "Účet Steam"
+
+#. i18n: keyword: VerifyEmail
+msgid "Verify Email"
+msgstr "Potvrdit Email"
+
+#. i18n: keyword: VerificationEmailSuccessTitle
+msgid "Verification Email Sent"
+msgstr "Potvrzovací Email byl odeslán"
+
+#. i18n: keyword: VerificationEmailSuccessDescription
+msgid "We’ve sent a verification email to your email address. To complete your registration, please click the link contained in the email. Emails are usually sent instantly. If you have not received the email after an hour, first check your spam folder."
+msgstr "Na vaši emailovou adresu jsme zaslali ověření. Pro dokončení registrace prosím klikněte na odkaz v emailu. Emaily se obvykle odesílají okamžitě. Pokud email neobdržíte do hodiny, nejprve zkontrolujte složku s nevyžádanou poštou."
+
+#. i18n: keyword: VerificationEmailFailureTitle
+msgid "Invalid Verification"
+msgstr "Neplatné Ověření"
+
+#. i18n: keyword: VerificationEmailFailureDescription
+msgid "Oops, it looks like the link you used to get here was invalid."
+msgstr "Jejda, vypadá to, že odkaz na stránku byl neplatný."
+
+#. i18n: keyword: E_EMAIL_IS_NOT_VERIFIED
+msgid "Please verify your email address to continue."
+msgstr "Pro pokračování prosím ověřte svou emailovou adresu."
+
+#. i18n: keyword: E_EMAIL_VERIFIED
+msgid "Your email has already been verified."
+msgstr "Váš email už byl ověřen."
+
+#. i18n: keyword: EmailStatusNotVerified
+msgid "Not Verified"
+msgstr "Neověřeno"
+
+#. i18n: keyword: EmailStatusVerified
+msgid "Verified"
+msgstr "Ověřeno"
+
+#. i18n: keyword: RegistrationComplete
+msgid "Successful Verification"
+msgstr "Ověření bylo úspěšné"
+
+#. i18n: keyword: RegistrationCompleteDescription
+msgid "Thanks for verifying your email.</p><p>You’re good to go! You can now return to your game and play online. If you have suggestions, feedback or need support during the beta, head over to the Klei community forum."
+msgstr "Děkujeme za ověření vašeho e-mailu.</p><p>Vše je v pořádku! Nyní se můžete vrátit do hry a hrát online. Pokud máte návrhy, zpětnou vazbu nebo potřebujete během bety pomoc, navštivte komunitní fórum Klei."
+
+#. i18n: keyword: VisitCommunityForum
+msgid "Visit Klei Community Forum"
+msgstr "Navštívit komunitní fórum Klei"
+
+#. i18n: keyword: Login
+msgid "Login"
+msgstr "Přihlásit se"
+
+#. i18n: keyword: Logout
+msgid "Logout"
+msgstr "Odhlásit se"
+
+#. i18n: keyword: LoginTitle
+msgid "Klei Account Log In"
+msgstr "Přihlášení k účtu Klei."
+
+#. i18n: keyword: LoginDescription
+msgid "Log into your Klei account to see all your Klei games, trade game items with friends, sign up for betas and get access to exclusive content.</p><p>Choose a platform to log in:"
+msgstr "Přihlaste se ke svému účtu Klei, abyste viděli všechny své hry, mohli obchodovat herní předměty s přáteli, získali možnost registrovat se pro beta verze a přístup k exkluzivnímu obsahu.</p><p>Vyberte platformu pro přihlášení:"
+
+#. i18n: keyword: Subscribe
+msgid "Subscribe"
+msgstr "Odebírat"
+
+#. i18n: keyword: Subscribing
+msgid "Subscribing..."
+msgstr "Odebírání..."
+
+#. i18n: keyword: SubscribeContent
+msgid "Get the latest major news and updates for {{.GameName}}. We do not send a lot of email, but when we do we try to make it count! Easily unsubscribe at any time from the bottom of any email we do send. For the latest news you can also follow us on Twitter <a href=\"https://twitter.com/klei\" target=\"_blank\">@Klei</a> and visit our official <a href=\"{{.ForumURL}}\" target=\"_blank\">{{.GameName}}</a>!"
+msgstr "Získejte nejnovější důležité zprávy a aktualizace pro {{.GameName}}. Neposíláme mnoho emailů, ale když už ano, snažíme se, aby za to stály! Odběr můžete kdykoli snadno odhlásit v dolní části libovolného e-mailu, který vám zašleme. Pro nejnovější zprávy nás také můžete sledovat na Twitteru <a href=\"https://twitter.com/klei\" target=\"_blank\">@Klei</a> a navštivte naše oficiální <a href=\"{{.ForumURL}}\" target=\"_blank\">{{.GameName}}</a>!"
+
+#. i18n: keyword: SubscribeComplete
+msgid "Subscription is complete"
+msgstr "Odběr byl dokončen"
+
+#. i18n: keyword: SubscribeCompleteDescription
+msgid "Your email subscription has been processed. If this is the first time you subscribe to one of our newsletters, you will receive a confirmation email."
+msgstr "Vaše přihlášení k odběru bylo zpracováno. Pokud se přihlašujete k odběru poprvé, obdržíte potvrzovací e-mail."
+
+#. i18n: keyword: UserInfo
+msgid "User Info"
+msgstr "Uživatelské informace"
+
+#. i18n: keyword: UsefulLinks
+msgid "Useful Links"
+msgstr "Užitečné odkazy"
+
+#. i18n: keyword: KleiUserID
+msgid "Klei User ID"
+msgstr "Klei Uživatelské ID"
+
+#. i18n: keyword: FirstSeen
+msgid "First Seen"
+msgstr "Zobrazeno poprvé"
+
+#. i18n: keyword: Change
+msgid "Change"
+msgstr "Změnit"
+
+#. i18n: keyword: KleiCommunity
+msgid "Klei Community"
+msgstr "Komunita Klei"
+
+#. i18n: keyword: OpenForums
+msgid "Open Forums"
+msgstr "Otevřít fóra"
+
+#. i18n: keyword: Newsletter
+msgid "Newsletter"
+msgstr "Novinky"
+
+#. i18n: keyword: EditSubscriptions
+msgid "Edit Subscriptions"
+msgstr "Upravit odběry."
+
+#. i18n: keyword: LearnMore
+msgid "Learn More"
+msgstr "Zjistit více"
+
+#. i18n: keyword: UnsubscribeFromEmails
+msgid "Unsubscribe from emails"
+msgstr "Přestat odebírat emaily"
+
+#. i18n: keyword: SignupForABeta
+msgid "Sign up for a Beta"
+msgstr "Registrace do bety"
+
+#. i18n: keyword: DownloadPersonalData
+msgid "Download Personal Data"
+msgstr "Stáhnout osobní údaje"
+
+#. i18n: keyword: GamePlayerID
+msgid "Player ID"
+msgstr "ID hráče"
+
+#. i18n: keyword: UserNotFound
+msgid "user not found"
+msgstr "Uživatel nenalezen"
+
+#. i18n: keyword: LinkedAccounts
+msgid "Linked Accounts"
+msgstr "Propojené účty"
+
+#. i18n: keyword: LinkAccountButton
+msgid "Link Account"
+msgstr "Propojit účet"
+
+#. i18n: keyword: AddedOn
+msgid "Added On"
+msgstr "Přidáno"
+
+#. i18n: keyword: AccountLinkRulesTitle
+msgid "Streaming Rules"
+msgstr "Pravidla pro streamování"
+
+#. i18n: keyword: AccountLinkRulesDescription
+msgid "Klei Rewards are intended to be a way to support streamers that provide quality content for our community, and “Away From Keyboard (AFK)” streams disrupt the effectiveness of the system. AFK streams or streams showing content other than Don’t Starve or Don’t Starve Together are not allowed. Streamers breaking these rules will be unlinked and potentially banned from participating ever again."
+msgstr "Klei Odměny mají za cíl podpořit streamery, kteří vytvářejí kvalitní obsah pro naši komunitu, ale „Away From Keyboard (AFK)” streameři narušují efektivitu tohoto systému. AFK Streamy nebo streamy s jiným obsahem než Don't Starve nebo Don't Starve Together nejsou povoleny. Streameři, kteří poruší tato pravidla, budou odpojeni a potenciálně jim bude navždy zakázána účast."
+
+#. i18n: keyword: AccountLinkRulesAccept
+msgid "Accept and Continue"
+msgstr "Přijmout a pokračovat"
+
+#. i18n: keyword: ChangeEmail
+msgid "Change Email"
+msgstr "Změnit email"
+
+#. i18n: keyword: ChangeEmailDescription
+msgid "This is the email associated with this account. It is what we use for important system alerts and account support."
+msgstr "Toto je emailová adresa spojená s tímto účtem. Používáme ji pro důležitá systémová upozornění a podporu účtu."
+
+#. i18n: keyword: ChangeEmailInProgress
+msgid "We have sent a verification code to your new email address to authorize the change."
+msgstr "Na vaši novou emailovou adresu jsme zaslali ověřovací kód pro schválení změn."
+
+#. i18n: keyword: Profile
+msgid "Profile"
+msgstr "Profil"
+
+#. i18n: keyword: Birthday
+msgid "Birthday"
+msgstr "Den narození"
+
+#. i18n: keyword: Month
+msgid "Month"
+msgstr "Měsíc"
+
+#. i18n: keyword: Year
+msgid "Year"
+msgstr "Rok"
+
+#. i18n: keyword: ChangeBirthday
+msgid "Change Birthday"
+msgstr "Změnit datum narození"
+
+#. i18n: keyword: ChangeBirthdayDescription
+msgid "To comply with ESRB and PEGI communication standards, we are required to know your age to ensure we are sending only age appropriate content."
+msgstr "Abychom splnili komunikační standardy ESRB a PEGI, musíme znát váš věk, abychom se ujistili, že vám budeme zasílat pouze obsah vhodný pro daný věk."
+
+#. i18n: keyword: ChangeBirthdayDone
+msgid "Birthday successfully changed!"
+msgstr "Datum narození úspěšně změněno!"
+
+#. i18n: keyword: Inventory
+msgid "Inventory"
+msgstr "Inventář"
+
+#. i18n: keyword: HideSteamInventory
+msgid "Hide Steam Inventory"
+msgstr "Skrýt inventář Steamu"
+
+#. i18n: keyword: HideSteamInventoryDescription
+msgid "Checking the boxes below will hide the items associated to your Klei games from Steam. You still own your items and will be able to see them in the games. If you want to make the inventory visible again, simply uncheck the boxes and save your changes."
+msgstr "Zaškrtnutím níže uvedených políček skryjete položky spojené s vašimi hrami Klei ve službě Steam. Své předměty stále vlastníte a budete je moci vidět ve hře. Pokud chcete inventář znovu zobrazit, jednoduše zrušte zaškrtnutí políček a uložte změny."
+
+#. i18n: keyword: InventoryHasBeenHidden
+msgid "Inventory has been hidden"
+msgstr "Inventář byl skrytý"
+
+#. i18n: keyword: MarketingOptions
+msgid "Marketing Options"
+msgstr "Marketingové možnosti"
+
+#. i18n: keyword: MarketingRequiresBirthday
+msgid "To edit marketing options, please set your birthday (in Profile)"
+msgstr "Chcete-li upravit marketingové možnosti, nastavte prosím datum narození (v profilu)."
+
+#. i18n: keyword: MarketingOptionsDescription
+msgid "Use these options to configure your newsletter subscription. Remember, you can unsubscribe at any time."
+msgstr "Pomocí těchto možností si můžete upravit odběr novinek. Nezapomeňte, že se můžete kdykoli odhlásit."
+
+#. i18n: keyword: MarketingOptionsUnsubscribe
+msgid "I do not want to receive marketing emails"
+msgstr "Nechci dostávat marketingové emaily"
+
+#. i18n: keyword: MarketingOptionsSubscribe
+msgid "I want to receive marketing emails (game news, special events, beta invites, sales, etc.)"
+msgstr "Chci dostávat marketingové e-maily (herní novinky, speciální akce, pozvánky na beta testování, slevy atd.)"
+
+#. i18n: keyword: MarketingOptionsDetails
+msgid "For more detailed information about each game, please select the boxes below:"
+msgstr "Pro podrobnější informace o jednotlivých hrách prosím zaškrtněte níže uvedená políčka:"
+
+#. i18n: keyword: MarketingOptionsPending
+msgid "We have sent you an email to confirm your subscription to our mailing list."
+msgstr "Poslali jsme vám email s potvrzením o přidání odběru do našeho seznam adresátů."
+
+#. i18n: keyword: MarketingOptionsArchived
+msgid "Your newsletter subscription has been archived due to recent changes in your account. We archive newsletter subscriptions when you request deletion of your Klei account or when you make repetitive changes in your marketing options. You can try to subscribe one more time. If this does not work, please contact support."
+msgstr "Vaše přihlášení k odběru novinek bylo archivováno z důvodu nedávných změn ve vašem účtu. Odběry novinek archivujeme, když požádáte o smazání svého účtu Klei, nebo když opakovaně měníte své marketingové možnosti. O odběr se můžete pokusit ještě jednou. Pokud potíže přetrvají, kontaktujte prosím podporu."
+
+#. i18n: keyword: E_MARKETING_API_SERVICE_IS_OFFLINE
+msgid "The third-party service we use to manage your newsletter subscription is having problems processing our requests. Please try again later."
+msgstr "Služba třetí strany, kterou používáme ke správě vašeho odběru novinek, má problémy se zpracováním našich požadavků. Zkuste to prosím znovu později."
+
+#. i18n: keyword: LinkDiscordTitle
+msgid "Link Discord Account"
+msgstr "Propojit účet Discordu"
+
+#. i18n: keyword: LinkDiscordDescription
+msgid "This will link your Discord Account to your Klei Account."
+msgstr "Tímto propojíte svůj Discord účet s účtem Klei."
+
+#. i18n: keyword: UnlinkDiscordTitle
+msgid "Unlink Discord Account"
+msgstr "Odpojit účet Discordu"
+
+#. i18n: keyword: LinkAccountsTitle
+msgid "Link Accounts"
+msgstr "Propojit účty"
+
+#. i18n: keyword: LinkAccountsDescription
+msgid "Link your Klei Account to other services such as Twitch, Bilibili, Douyu, and Discord."
+msgstr "Propojte svůj účet Klei s dalšími službami, jako jsou Twitch, Bilibili, Douyu a Discord."
+
+#. i18n: keyword: MergeAccountTitle
+msgid "Merge An Account"
+msgstr "Sloučit účet"
+
+#. i18n: keyword: MergeAccountInstructionsDescription
+msgid "If you are using a public computer or one you share with other people you may want to use your browser's \"Incognito Window\" function (or equivalent) to ensure you are merging your own accounts and not someone else's, as the account merge process cannot be reversed."
+msgstr "Pokud používáte veřejný počítač nebo počítač, který sdílíte s jinými uživateli, doporučujeme použít funkci Anonymního okna ve vašem prohlížeči, abyste se ujistili, že slučujete své vlastní účty a nikoli účty někoho jiného, ​​protože proces sloučení účtů nelze vrátit zpět."
+
+#. i18n: keyword: MergeAccountInstructionsContinue
+msgid "Continue"
+msgstr "Pokračovat"
+
+#. i18n: keyword: ProviderConnectedTitle
+msgid "Connected"
+msgstr "Připojeno"
+
+#. i18n: keyword: ProviderConnectedID
+msgid "ID:"
+msgstr "ID:"
+
+#. i18n: keyword: ProviderNotConnected
+msgid "Not connected"
+msgstr "Nepřipojeno"
+
+#. i18n: keyword: MergeAccountDescription
+msgid "This process will allow one Klei account to be associated to multiple platforms. This is intended for when you have accounts on multiple platforms and want them all to be linked to a single Klei account."
+msgstr "Tento proces umožní propojení jednoho účtu Klei s více platformami. To je pro případ, že máte účty na více platformách a chcete je všechny propojit s jedním účtem Klei."
+
+#. i18n: keyword: MergeAccountSelectDescription
+msgid "Please select the account you wish to keep. <b>You will lose your in-game progress on the other account.</b>"
+msgstr "Vyberte si prosím účet, který chcete ponechat. <b>Na druhém účtu ztratíte svůj herní postup.</b>"
+
+#. i18n: keyword: MergeAutoMergeInto
+msgid "User <b>${userProfileA.data.KU}</b> will be merged into <b>${userProfileB.data.KU}</b>"
+msgstr "Uživatel <b>${userProfileA.data.KU}</b> bude sloučen do <b>${userProfileB.data.KU}</b>"
+
+#. i18n: keyword: MergeAutoNoEmail
+msgid "Email not linked"
+msgstr "Email nebyl propojen"
+
+#. i18n: keyword: MergeAccountConsent
+msgid "Please click each checkbox to confirm that you have read and understand the following."
+msgstr "Zaškrtnutím jednotlivých políček potvrzujete, že jste si přečetl/a a rozumíte následujícím pokynům."
+
+#. i18n: keyword: MergeAccountOptions
+msgid "Consent questions"
+msgstr "Souhlasit s otázky"
+
+#. i18n: keyword: MergeConsent
+msgid "Consent"
+msgstr "Přijímám"
+
+#. i18n: keyword: ConfirmOperation
+msgid "Confirm"
+msgstr "Potvrdit"
+
+#. i18n: keyword: MergeAccountConfirmation
+msgid "Please type in “merge accounts” but in UPPERCASE letters, to confirm:"
+msgstr "Pro potvrzení prosím napište „merge accounts“ VELKÝMI PÍSMENY:"
+
+#. i18n: keyword: MergeAccountButton
+msgid "I understand the consequences, merge these accounts"
+msgstr "Rozumím následkům ze sloučením. Sloučit účty"
+
+#. i18n: keyword: MergeAccountSuccessTitle
+msgid "Successful Account Merge"
+msgstr "Účty byly úspěšně sloučeny"
+
+#. i18n: keyword: MergeAccountSuccessDescription
+msgid "The account merge operation was a success.</p><p>We have cleared your session to allow you to login with the new account.</p><p>If you have merged Epic and Steam and you have Griftlands on either platform, it will be granted on the other platform as well.</p><p>Remember you need to <strong>start the game at least once</strong> for us to be able to detect it."
+msgstr "Sloučení účtů proběhlo úspěšně.</p><p>Vymazali jsme vaši relaci, abyste se mohli přihlásit s novým účtem.</p><p>Pokud jste sloučili Epic a Steam a máte Griftlands na kterékoli z platforem, bude vám uděleno i na druhé platformě.</p><p>Nezapomeňte, že musíte <strong>hru spustit alespoň jednou,</strong> abychom ji mohli nalézt."
+
+#. i18n: keyword: MergeAccountSuccessShortDescription
+msgid "The account merge operation was a success!"
+msgstr "Sloučení účtů proběhlo úspěšně!"
+
+#. i18n: keyword: MergeAccountFixWarnings
+msgid "Fix Warnings"
+msgstr "Opravte varování"
+
+#. i18n: keyword: MergeAccountDate
+msgid "Account creation date"
+msgstr "Datum vytvoření účtu"
+
+#. i18n: keyword: MergeAccountEmail
+msgid "Klei Account email"
+msgstr "Email účtu Klei"
+
+#. i18n: keyword: MergeAccountKeepThis
+msgid "Keep this account"
+msgstr "Ponechte tento účet"
+
+#. i18n: keyword: MergeAccountMergeThis
+msgid "Merge this account"
+msgstr "Sloučit tento účet"
+
+#. i18n: keyword: MergeAccountCheckProfile
+msgid "Please double check this is the correct gaming account to merge."
+msgstr "Prosíme, dvakrát zkontrolujte, zda chcete sloučit správný herní účet."
+
+#. i18n: keyword: MergeAccountCheckProfileSelected
+msgid "Make sure this is the account you want to keep."
+msgstr "Ujistěte se, zda se jedná o účet, který si chcete ponechat."
+
+#. i18n: keyword: MergeAccountCheckProfileUnselected
+msgid "You'll lose all your in-game progress in this account."
+msgstr "Ztratíte veškerý herní postup na tomto účtu."
+
+#. i18n: keyword: MergeAccountReadyButton
+msgid "Merge accounts"
+msgstr "Sloučit účty"
+
+#. i18n: keyword: MergeAccountReady
+msgid "You will be able to log in with the new account after submitting."
+msgstr "Po odeslání se budete moci přihlásit s novým účtem."
+
+#. i18n: keyword: MergeAccountMerging
+msgid "Merging…"
+msgstr "Slučování..."
+
+#. i18n: keyword: MergeAccountDoNotLeave
+msgid "Please do not leave this page"
+msgstr "Prosíme, neopouštějte tuto stránku"
+
+#. i18n: keyword: MergeAccountWarningsTitle
+msgid "Warning"
+msgstr "Varování"
+
+#. i18n: keyword: MergeAccountWarningsSubtitle
+msgid "You need to fix these issues"
+msgstr "Musíte opravit tyto problémy"
+
+#. i18n: keyword: MergeAccountConsentQuestion1
+msgid "DO NOT use this if you do not own both accounts. Both accounts will be considered a single person and will not be able to play multiplayer games at the same time."
+msgstr "NEPOUŽÍVEJTE tuto funkci, pokud nevlastníte oba účty. Oba účty budou považovány za účty jedné osoby a nebudete moci hrát hry pro více hráčů současně."
+
+#. i18n: keyword: MergeAccountConsentQuestion2
+msgid "This process is permanent and cannot be reverted or changed."
+msgstr "Tento proces je trvalý a nelze jej vrátit ani změnit."
+
+#. i18n: keyword: MergeAccountConsentQuestion3
+msgid "Once a platform is linked to a Klei Account it cannot be unlinked."
+msgstr "Jakmile je platforma propojena s účtem Klei, nelze ji odpojit."
+
+#. i18n: keyword: MergeInProgressTitle
+msgid "Merge In Progress"
+msgstr "Probíhá slučování"
+
+#. i18n: keyword: MergeInProgressDescription
+msgid "You have been logged out because an interruption occurred while account merging was in progress. Please log in again to try to continue merging."
+msgstr "Byli jste odhlášeni, protože během slučování účtů došlo k přerušení. Pro pokračování slučování se prosím znovu přihlaste."
+
+#. i18n: keyword: ContinueMergeTitle
+msgid "Continue Merge"
+msgstr "Pokračovat ve sloučení"
+
+#. i18n: keyword: ContinueMergeDescription
+msgid "Your account is in the process of merging <b>{{ .Data.SourceKU }}</b> into <b>{{ .Data.DestinationKU }}</b>, you will not be able to log in until the merge has been completed.<br>Please click the button below to continue merging."
+msgstr "Váš účet se právě slučuje <b>{{ .Data.SourceKU }}</b> do <b>{{ .Data.DestinationKU }}</b>, Nebudete se moci přihlásit, dokud nebude sloučení dokončeno.<br>Pro pokračování ve slučování klikněte prosím na tlačítko níže."
+
+#. i18n: keyword: ContinueMergeShortDescription
+msgid "Your account is in the process of merging <b>{{ .Data.SourceKU }}</b> into <b>{{ .Data.DestinationKU }}</b>.<br>Please click the button below to continue merging."
+msgstr "Váš účet se právě slučuje <b>{{ .Data.SourceKU }}</b> do <b>{{ .Data.DestinationKU }}</b>.<br>Pro pokračování slučování klikněte prosím na tlačítko níže."
+
+#. i18n: keyword: ContinueMergeButton
+msgid "Continue Merging"
+msgstr "Pokračovat ve slučování"
+
+#. i18n: keyword: E_ACCOUNT_MERGE_NOT_SUPPORTED
+msgid "Unfortunately, the gaming platform you are trying to merge does not have the capabilities to execute this operation yet."
+msgstr "Herní platforma, kterou se pokoušíte sloučit, bohužel zatím neumožňuje provedení této operace."
+
+#. i18n: keyword: E_ACCOUNT_MERGE_INVALID_CONSENT
+msgid "Invalid user consent, you need to read the account merge instructions very carefully."
+msgstr "Neplatný souhlas uživatele, pečlivě si přečtěte pokyny ke sloučení účtů."
+
+#. i18n: keyword: E_ACCOUNT_MERGE_MISSING_DATA
+msgid "It is impossible to merge your accounts right now because some data is missing. Please log out and start the process again. Make sure that your web browser accepts cookies and the two accounts you are going to merge are correct."
+msgstr "Vaše účty momentálně nelze sloučit, protože některá data chybí. Odhlaste se a spusťte proces znovu. Ujistěte se, že váš webový prohlížeč přijímá soubory cookies a že oba účty, které chcete sloučit jsou správné."
+
+#. i18n: keyword: E_ACCOUNT_MERGE_WARNING_DIFFERENT_EMAIL
+msgid "Please update your *Klei* accounts to use the same email address and start the process again."
+msgstr "Aktualizujte prosím své účty *Klei* tak, aby používaly stejnou emailovou adresu, a spusťte proces znovu."
+
+#. i18n: keyword: E_ACCOUNT_MERGE_WARNING_EMAIL_NOT_VALIDATED
+msgid "Please verify/validate the email address in both Klei Accounts and start the process again."
+msgstr "Ověřte/potvrďte prosím emailovou adresu v obou účtech Klei a spusťte proces znovu."
+
+#. i18n: keyword: E_ACCOUNT_MERGE_WARNING_BANNED
+msgid "We cannot merge your accounts because one of them is banned."
+msgstr "Nemůžeme sloučit vaše účty, protože jeden z nich byl zabanován."
+
+#. i18n: keyword: E_ACCOUNT_MERGE_WARNING_PASSWORD_RESET
+msgid "It appears your password was reset some time ago but you never finished the verification process."
+msgstr "Zdá se, že vaše heslo bylo před nějakou dobou resetováno, ale proces ověření nebyl nikdy nedokončen."
+
+#. i18n: keyword: E_ACCOUNT_MERGE_WARNING_MARKED_FOR_DELETION
+msgid "We cannot merge your accounts because one of them is marked for deletion."
+msgstr "Vaše účty nemůžeme sloučit, protože jeden z nich byl označen ke smazání."
+
+#. i18n: keyword: E_ACCOUNT_MERGE_WARNING_NOTHING_TO_MERGE
+msgid "There is nothing to merge for this account."
+msgstr "Pro tento účet není nic ke sloučení."
+
+#. i18n: keyword: E_ACCOUNT_MERGE_WARNING_PLATFORM_CONFLICT_klei.EpicID
+msgid "You already merged your Epic Games account."
+msgstr "Svůj účet Epic Games jste již sloučil/a."
+
+#. i18n: keyword: E_ACCOUNT_MERGE_WARNING_PLATFORM_CONFLICT_klei.SteamID
+msgid "You already merged your Steam account."
+msgstr "Svůj Steam účet jste již sloučil/a."
+
+#. i18n: keyword: E_ACCOUNT_MERGE_WARNING_PLATFORM_CONFLICT_klei.XboxPWID
+msgid "You already merged your Xbox Network account."
+msgstr "Svůj účet Xbox Network jste již sloučil/a"
+
+#. i18n: keyword: E_ACCOUNT_MERGE_WARNING_PLATFORM_CONFLICT_klei.NintendoPPID
+msgid "You already merged your Nintendo account."
+msgstr "Svůj účet Nintendo jsi již sloučil/a."
+
+#. i18n: keyword: E_ACCOUNT_MERGE_WARNING_PLATFORM_CONFLICT_klei.RailCommonID
+msgid "You already merged your WeGame account."
+msgstr "Svůj účet WeGame jsi již sloučil/a."
+
+#. i18n: keyword: OwnershipDescription
+msgid "Use this page to get access to the games you already own in a different gaming platform."
+msgstr "Použijte tuto stránku pro získání přístupu ke hrám, které již vlastníte na jiné herní platformě."
+
+#. i18n: keyword: OwnershipTableDescription
+msgid "The table below shows you the ownership status of your games in different gaming platforms."
+msgstr "Tabulka níže ukazuje stav vlastnictví vašich her na jiných herních platformách."
+
+#. i18n: keyword: OwnershipGrantingText
+msgid "Game granting is in progress. This operation may take several minutes, in the meantime you can visit the game ownership page for updates. We appreciate your patience and hope you enjoy playing the game with your friends."
+msgstr "Probíhá proces herního udělování. Tato operace může trvat několik minut, mezitím můžete navštívit stránku vlastněných her,  kde najdete aktuální informace. Děkujeme za vaši trpělivost a doufáme, že si hru s přáteli užijete."
+
+#. i18n: keyword: OwnershipPageButton
+msgid "Visit Game Ownership Page"
+msgstr "Navštívit stránku vlastněných her"
+
+#. i18n: keyword: OWNERSHIP_STATUS_OWNED_BOUGHT
+msgid "Purchased"
+msgstr "Zakoupeno  "
+
+#. i18n: keyword: OWNERSHIP_STATUS_OWNED_GRANTED
+msgid "Granted by Klei"
+msgstr "Poskytnuto Klei"
+
+#. i18n: keyword: OWNERSHIP_STATUS_GRANTING
+msgid "Granting..."
+msgstr "Poskytování..."
+
+#. i18n: keyword: OWNERSHIP_STATUS_GRANT_AVAILABLE
+msgid "Available for free"
+msgstr "Dostupné zdarma"
+
+#. i18n: keyword: OWNERSHIP_STATUS_TEMPORARY
+msgid "Temporarily allowed"
+msgstr "Dočasně povoleno"
+
+#. i18n: keyword: OWNERSHIP_STATUS_UNOWNED
+msgid "Not owned"
+msgstr "Nevlastněno"
+
+#. i18n: keyword: OWNERSHIP_STATUS_UNKNOWN_TEMPORARY
+msgid "Temporary error, please retry later"
+msgstr "Dočasná chyba, zkuste to prosím později."
+
+#. i18n: keyword: OWNERSHIP_STATUS_UNKNOWN_PERMANENT
+msgid "Unknown Status"
+msgstr "Neznámý stav"
+
+#. i18n: keyword: DeleteAccount
+msgid "Delete Account"
+msgstr "Smazat účet"
+
+#. i18n: keyword: UnlinkThis
+msgid "Unlink"
+msgstr "Odpojit"
+
+#. i18n: keyword: UnlinkThisQuestion
+msgid "Are you sure you want to unlink your"
+msgstr "Jste si jistí, že chcete odpojit svůj účet?"
+
+#. i18n: keyword: UnlinkAccount
+msgid "Unlink Account"
+msgstr "Odpojit účet"
+
+#. i18n: keyword: DeleteAccountDescription
+msgid "Once you delete your account, there is no going back. Please be certain."
+msgstr "Jakmile smažete svůj účet, není cesty zpět. Buďte si tím prosím jistí."
+
+#. i18n: keyword: DeleteAccountAreYouSure
+msgid "Are you absolutely sure?"
+msgstr "Jste si naprosto jistý/á?"
+
+#. i18n: keyword: MustReadAllWarnings
+msgid "Unexpected bad things will happen if you don’t read this!"
+msgstr "Stanou se nečekané špatné věci! Pokud si tohle nepřečtete!"
+
+#. i18n: keyword: DeleteAccountExplanation
+msgid "At your request, your <b>Klei account</b> and all personally identifiable information related to your account (excluding financial transactions and information related to abuse) will be submitted to be permanently removed from our system.</p><p><b>Please note: You will not be able to reverse this action, and all data will be completely and irrecoverably removed.</b></p><p><strong>This means you will no longer be able to play any game that requires a Klei Account (Don’t Starve Together and Hot Lava) the {{.PlatformName}} account will be banned permanently, and all records will be destroyed forever including progress, items and entitlements.</strong>"
+msgstr "Na vaši žádost bude váš <b>účet Klei</b> a veškeré osobní údaje spojené s vaším účtem (s výjimkou finančních transakcí a informací týkajících se zneužití) odeslány k trvalému odstranění z našeho systému.</p><p><b>Upozornění: Tuto akci nebudete moci vrátit zpět a veškerá data budou zcela a nenávratně smazána.</b></p><p><strong>To znamená, že již nebudete moci hrát žádné hry, která vyžaduje účet Klei (Don’t Starve Together a Hot Lava). Účet {{.PlatformName}} bude trvale zablokován a všechny záznamy budou navždy zničeny, včetně postupu, předmětů a nároků.</strong>"
+
+#. i18n: keyword: DeleteAccountOptions
+msgid "Check the boxes to confirm you understand what is going to happen:"
+msgstr "Zaškrtněte políčka pro potvrzení, že rozumíte tomu, co se bude dít:"
+
+#. i18n: keyword: DeleteAccountOptionsProgress
+msgid "Delete my progress in Klei games"
+msgstr "Smazat můj postup v hrách Klei"
+
+#. i18n: keyword: DeleteAccountOptionsInventory
+msgid "Delete all the items in my game inventory"
+msgstr "Smazat všechny položky v mém herním inventáři"
+
+#. i18n: keyword: DeleteAccountOptionsPurchases
+msgid "Delete items from my Steam inventory, including purchased items"
+msgstr "Smazat položky z mého inventáře Steam, včetně zakoupených položek"
+
+#. i18n: keyword: DeleteAccountOptionsNoPlayDST
+msgid "I do not want to play Don’t Starve Together anymore"
+msgstr "Už nechci dál hrát Don't Starve Together"
+
+#. i18n: keyword: DeleteAccountOptionsNoPlayHL
+msgid "I do not want to play Hot Lava anymore"
+msgstr "Už nechci dál hrát Hot Lava"
+
+#. i18n: keyword: DeleteAccountOptionsBanAccount
+msgid "Ban my {{.PlatformName}} account from playing Klei games for a MINIMUM of 30 days"
+msgstr "Zabanujte můj účet na platformě {{.PlatformName}} od hraní her Klei na dobu NEJMÉNĚ 30 dnů."
+
+#. i18n: keyword: DeleteAccountConfirm
+msgid "Confirm Deletion"
+msgstr "Potvrďte smazání"
+
+#. i18n: keyword: DeleteAccountConfirmation
+msgid "Please type in “delete my account” but in UPPERCASE letters, to confirm:"
+msgstr "Pro potvrzení prosím napište „delete my account”, ale VELKÝMI PÍSMENY:"
+
+#. i18n: keyword: DeleteAccountReason
+msgid "Please explain the reason for the account deletion:"
+msgstr "Prosím sdělte nám důvodu smazání účtu:"
+
+#. i18n: keyword: DeleteAccountButton
+msgid "I understand the consequences, delete this account"
+msgstr "Rozumím následkům, smažte tento účet."
+
+#. i18n: keyword: VerifyAccountDeletionTitle
+msgid "Verify Account Deletion"
+msgstr "Ověřte smazání účtu"
+
+#. i18n: keyword: VerifyAccountDeletionDescription
+msgid "We emailed you a verification code to confirm the deletion of your account, please copy the code, and paste it into the form below.</p><p>If you didn’t receive the verification code, click “Cancel”, make sure your email is correct, and start the process again.</p><p>If you didn’t request the deletion of your account, then someone else with access to your {{.PlatformName}} account did it on your behalf. Click “Cancel” to stop the process entirely, and then change the password of your {{.PlatformName}} account to prevent this from happening again."
+msgstr "Zaslali jsme vám email s ověřovacím kódem pro potvrzení smazání vašeho účtu. Zkopírujte prosím kód a vložte jej do formuláře níže.</p><p>Pokud jste ověřovací kód neobdrželi, klikněte na tlačítko „Zrušit“, ujistěte se, že je váš email správný, a spusťte proces znovu.</p><p>Pokud jste nepožádali o smazání svého účtu, pak to za vás udělal někdo jiný s přístupem k vašemu účtu {{.PlatformName}}. Kliknutím na tlačítko „Zrušit“ proces zcela zastavíte a poté změňte heslo svého účtu {{.PlatformName}}, abyste zabránili opakování této situace."
+
+#. i18n: keyword: VerifyAccountDeletionCode
+msgid "Verification Code"
+msgstr "Ověřovací kód"
+
+#. i18n: keyword: VerifyAccountDeletionProceed
+msgid "Proceed"
+msgstr "Pokračovat"
+
+#. i18n: keyword: CancelOperation
+msgid "Cancel"
+msgstr "Zrušit"
+
+#. i18n: keyword: ExportData
+msgid "Export Data"
+msgstr "Exportovat data"
+
+#. i18n: keyword: ExportDataShortDescription
+msgid "We can arrange for a report of your account details as controlled by Klei."
+msgstr "Můžeme vám zajistit zprávu o údajích z vašeho účtu, který spravuje Klei."
+
+#. i18n: keyword: CreatorProgram
+msgid "Klei Creator Program"
+msgstr "Program Klei pro tvůrce obsahu "
+
+#. i18n: keyword: CreatorProgramInfoHeader
+msgid "Creator Program Info and Consent"
+msgstr "Informace a souhlas s programem pro tvůrce"
+
+#. i18n: keyword: CreatorProgramInfoDescription
+msgid "Thank you for your interest in the Klei Creator Program.<p>The Klei Creator Program is intended to provide a way for us to thank content creators for their support by helping them engage with their fans when creating content centered around our games.</p><p>This program is intended for creators of all sizes; however, to maintain the program's intention, we ask that creators be reasonably established in the community before participating.</p><p>For more general information about the Creator Program and what it offers, please check out our <a href='https://klei.gg/KleiAmbassadorInfo' target='_blank' rel='noopener noreferrer'>article here</a>.</p>"
+msgstr "Děkujeme za váš zájem o program Klei pro tvůrce.<p>Program Klei pro tvúrce nám poskytuje způsob, jak poděkovat tvůrcům obsahu za jejich podporu tím, že jim pomůže spojit se s jejich fanoušky při tvorbě obsahu zaměřeného na naše hry.</p><p>Tento program je určen pro tvůrce všech velikostí; abychom však zachovali jeho záměr, žádáme tvůrce, aby se před účastí v komunitě dostatečně prosadily.</p><p>Obecnější informace o programu pro tvůrce a jeho nabídkách naleznete v našem <a href='https://klei.gg/KleiAmbassadorInfo' target='_blank' rel='noopener noreferrer'>článku zde</a>.</p>"
+
+#. i18n: keyword: CreatorProgramInfoConsent
+msgid "If you would like to apply, please confirm the following."
+msgstr "Pokud se chcete přihlásit, potvrďte prosím následující."
+
+#. i18n: keyword: CreatorProgramInfoConsentItem1
+msgid "You understand that benefits provided by the Creator Program are not guaranteed and may be discontinued at any time."
+msgstr "Berete na vědomí, že výhody poskytované programem pro tvůrce nejsou garantovány a mohou být kdykoli ukončeny."
+
+#. i18n: keyword: CreatorProgramInfoConsentItem2
+msgid "You understand that participation in the Creator Program is not an endorsement nor does it constitute a business relationship with Klei Entertainment."
+msgstr "Berete na vědomí, že účast v Programu pro tvůrce nepředstavuje doporučení ani obchodní vztah se společností Klei Entertainment."
+
+#. i18n: keyword: CreatorProgramInfoConsentItem3
+msgid "You understand that you are to remain a community member in good standing and while not bound by Klei’s Community Guidelines, you will act in good faith with other community members and Creators."
+msgstr "Berete na vědomí, že musíte zůstat členem komunity v dobrou pověstí a i když nejste vázáni Pokyny pro komunitu Klei, budete jednat v dobré víře s ostatními členy komunity a tvůrci."
+
+#. i18n: keyword: CreatorProgramInfoConsentItem4
+msgid "Klei expects nothing in return as a member of the program. However, we do expect members to act in good faith and may remove benefits from the program if we believe the program is being misused or your behavior is harmful to the community."
+msgstr "Klei nepožaduje nic na oplátku od členů prográmu. Očekáváme však, že členové budou jednat v dobré víře, a pokud se domníváme, že je program zneužíván nebo že vaše chování škodí komunitě, budou vám výhody z programu odebrány."
+
+#. i18n: keyword: CreatorProgramSignupInfo
+msgid "When you sign up, we will review your application. If approved, you will be added to our program and provided a link to the Creator Discord server where you can find additional information about the program."
+msgstr "Po registraci vaši žádost posoudíme. Pokud bude schválena, budete přidáni do našeho programu a poskytneme vám odkaz na Discord server tvůrců, kde naleznete další informace o programu."
+
+#. i18n: keyword: CreatorProgramSignupAgree
+msgid "I understand and agree. I would like to sign-up."
+msgstr "Rozumím a přijímám. Chci se zaregistrovat."
+
+#. i18n: keyword: CreatorProgramApplyButton
+msgid "Apply"
+msgstr "Použít"
+
+#. i18n: keyword: CreatorYouTubeContentCheck
+msgid "I mainly provide YouTube content"
+msgstr "Poskytuji převážně obsah pro YouTube"
+
+#. i18n: keyword: CreatorYouTubeInfo
+msgid "<p>Please provide the Channel ID of your YouTube channel below.<br>The instructions to find your YouTube Channel ID are <a href=\"https://support.google.com/youtube/answer/3250431?hl=en\" target=\"_blank\">here.</a></p><p><b>The email address listed in your YouTube \"About\" page must be the same as the verified email address for your Klei Account.</b></p>"
+msgstr "<p>Níže prosím uveďte ID vašeho kanálu YouTube.<br>Instrukce pro nalezení ID vašeho kanálu YouTube jsou <a href=\"https://support.google.com/youtube/answer/3250431?hl=en\" target=\"_blank\">zde.</a></p><p><b>Emailová adresa uvedená na Youtube stránce „About“ musí být stejná jako ověřená emailová adresa vašeho účtu Klei.</b></p>"
+
+#. i18n: keyword: CreatorBilibiliVerificationStepsDesc
+msgid "Please follow the steps below to verify your Bilibili account:"
+msgstr "Pro ověření účtu Bilibili prosím postupujte podle následujících kroků:"
+
+#. i18n: keyword: CreatorBilibiliVerificationStep1
+msgid "Provide a link to your Bilibili profile"
+msgstr "Uveďte odkaz na váš profil na Bilibili"
+
+#. i18n: keyword: CreatorBilibiliVerificationStep2
+msgid "Put the following code in the description of your Bilibili profile: <b>${verificationCode}</b> (You may remove this code once your application has been approved)"
+msgstr "Do popisu svého profilu Bilibili vložte následující kód: <b>${verificationCode}</b>  (Tento kód můžete odstranit, jakmile bude vaše žádost schválena)"
+
+#. i18n: keyword: CreatorDouyuVerificationStepsDesc
+msgid "Please follow the steps below to verify your Douyu account:"
+msgstr "Pro ověření účtu Douyu prosím postupujte podle následujících kroků:"
+
+#. i18n: keyword: CreatorDouyuVerificationStep1
+msgid "Provide a link to your Douyu profile"
+msgstr "Uveďte odkaz na váš profil na Douyu"
+
+#. i18n: keyword: CreatorDouyuVerificationStep2
+msgid "Put the following code in the description of your Douyu profile: <b>${verificationCode}</b> (You may remove this code once your application has been approved)"
+msgstr "Do popisu svého profilu na Douyu vložte následující kód: <b>${verificationCode}</b> (Tento kód můžete odstranit, jakmile bude vaše žádost schválena)"
+
+#. i18n: keyword: ChannelID
+msgid "Channel ID"
+msgstr "ID kanálu"
+
+#. i18n: keyword: Limit
+msgid "Limit"
+msgstr "Omezení"
+
+#. i18n: keyword: Available
+msgid "Available"
+msgstr "Dostupný "
+
+#. i18n: keyword: MoreInfo
+msgid "More Info"
+msgstr "Více informací"
+
+#. i18n: keyword: E_EXPORT_DATA_RECENTLY_USED
+msgid "It appears that you already downloaded your data less than 24 hours ago.<br><br>Please wait until tomorrow to download another copy of your data.<br><br>We appreciate your patience."
+msgstr "Zdá se, že jste si svá data stáhli před méně než 24 hodinami.<br><br>Se stažením další kopie vašich dat prosím vyčkejte do zítřka.<br><br>Děkujeme za vaši trpělivost."
+
+#. i18n: keyword: DownloadData
+msgid "Download Data"
+msgstr "Stáhnout data"
+
+#. i18n: keyword: DownloadingData
+msgid "Downloading Data..."
+msgstr "Stahování dat..."
+
+#. i18n: keyword: CreatorHubTitle
+msgid "Creator Hub"
+msgstr "Centrum pro autory"
+
+#. i18n: keyword: CreatorRewardRedeem
+msgid "Redeem"
+msgstr "Uplatnit"
+
+#. i18n: keyword: CreatorDescription
+msgid "Redeem creator rewards"
+msgstr "Uplatnit odměny pro tvůrce"
+
+#. i18n: keyword: CreatorPointsGlossary
+msgid "Creator Points are used to redeem skins and codes"
+msgstr "Body tvůrce se používají k uplatnění skinů a kódů"
+
+#. i18n: keyword: CreatorPoints
+msgid "Creator Points"
+msgstr "Body tvůrce"
+
+#. i18n: keyword: CreatorPointsEarn
+msgid "Earn: ${ambassadorInfo.earnAmount} creator points / ${ambassadorInfo.earnInterval}"
+msgstr "Získejte: ${ambassadorInfo.earnAmount} tvůrčích bodů / ${ambassadorInfo.earnInterval}"
+
+#. i18n: keyword: CreatorTiersGlossary
+msgid "Higher Creator Tiers get you more points"
+msgstr "Vyšší tvůrčí úroveň vám přinese více bodů"
+
+#. i18n: keyword: CreatorTier
+msgid "Creator Tier"
+msgstr "Tvůrčí úroveň"
+
+#. i18n: keyword: CreatorRewardCost
+msgid "Cost"
+msgstr "Cena"
+
+#. i18n: keyword: CreatorProgramShortDescription
+msgid "As a content creator, you can apply for the Klei Creator program here."
+msgstr "Jako tvůrce obsahu se můžete do programu Klei Creator přihlásit zde."
+
+#. i18n: keyword: CreatorProgramDescription
+msgid "Link at least one external account below. If your channel qualifies, you can apply for the Klei Creator program. Once your application is sent, please give us some time to review it."
+msgstr "Propojte níže alespoň jeden externí účet. Pokud váš kanál splňuje podmínky, můžete se přihlásit do programu Klei Creator. Jakmile bude vaše přihláška odeslána, dejte nám prosím nějaký čas na její kontrolu."
+
+#. i18n: keyword: CreatorProgramPleaseLinkAccount
+msgid "Please link at least one external account."
+msgstr "Propojte prosím alespoň jeden externí účet."
+
+#. i18n: keyword: CreatorProgramRequirementsNotMet
+msgid "You currently do not meet the requirements for application. Please link more accounts or try again another time."
+msgstr "Momentálně nesplňujete požadavky pro podání žádosti. Propojte prosím další účty nebo to zkuste znovu jindy."
+
+#. i18n: keyword: CreatorProgramRequirementsMet
+msgid "You qualify for the Creator Program!"
+msgstr "Máte nárok na program pro tvůrce!"
+
+#. i18n: keyword: CreatorProgramTellUsAboutYourself
+msgid "Please tell us a bit about yourself:"
+msgstr "Řekněte nám prosím něco o sobě:"
+
+#. i18n: keyword: CreatorProgramApplySuccess
+msgid "Your application was submitted! It will be reviewed soon."
+msgstr "Vaše žádost byla odeslána! Brzy bude zkontrolována."
+
+#. i18n: keyword: CreatorProgramApproved
+msgid "Your application has been approved and you're now a Klei Creator!"
+msgstr "Vaše žádost byla schválena a nyní jste Klei Creator!"
+
+#. i18n: keyword: CreatorProgramRejected
+msgid "Your last application has been denied. You can try again in <b>{{ .Data.CooldownDays }} days</b>."
+msgstr "Vaše poslední žádost byla zamítnuta. Můžete to zkusit znovu za <b>{{ .Data.CooldownDays }} dní</b>."
+
+#. i18n: keyword: CreatorProgramPending
+msgid "You have already submitted an application, it is currently being reviewed."
+msgstr "Žádost jste již odeslali a momentálně se posuzuje."
+
+#. i18n: keyword: CreatorRewardClaimed
+msgid "Successfully Claimed! An email has been sent to <b>{{ .Data.Email }}<b> with your codes."
+msgstr "Úspěšně uplatněno! Email s vašimi kódy byl odeslán na adresu <b>{{ .Data.Email }}<b>."
+
+#. i18n: keyword: AccountLinkedTitle
+msgid "Account Linked"
+msgstr "Účet propojen"
+
+#. i18n: keyword: MyGames
+msgid "My Games"
+msgstr "Moje hry"
+
+#. i18n: keyword: OtherGames
+msgid "Other Games"
+msgstr "Další hry"
+
+#. i18n: keyword: AvailableOn
+msgid "Available on all these platforms:"
+msgstr "K dispozici na všech těchto platformách:"
+
+#. i18n: keyword: GoToWebsite
+msgid "Go to Website"
+msgstr "Přejít na stránku"
+
+#. i18n: keyword: GetDRMFreeGames
+msgid "Get DRM-free Games"
+msgstr "Získejte hry bez DRM"
+
+#. i18n: keyword: DRMFreeGameKey
+msgid "DRM Game Key"
+msgstr "Herní klíč DRM"
+
+#. i18n: keyword: DRMFreeDownload
+msgid "DRM-Free Download"
+msgstr "Stažení bez DRM"
+
+#. i18n: keyword: DRMFreeDownloadDescription
+msgid "You can get a DRM-free download of this game. More information <a href='https://support.klei.com/hc/en-us/articles/360029557592-How-to-install-and-update-your-DRM-free-client' target='_blank' rel='noopener noreferrer'>here</a>."
+msgstr "Tuto hru si můžete stáhnout bez DRM. Více informací <a href='https://support.klei.com/hc/en-us/articles/360029557592-How-to-install-and-update-your-DRM-free-client' target='_blank' rel='noopener noreferrer'>zde</a>."
+
+#. i18n: keyword: E_DRM_KEYS_NO_GAMES
+msgid "Error: You do not seem to own any elegible games."
+msgstr "Chyba: Zdá se, že nevlastníte žádné vhodné hry."
+
+#. i18n: keyword: DontStarveTogetherServers
+msgid "Game Servers"
+msgstr "Herní servery"
+
+#. i18n: keyword: ItemsInventory
+msgid "Items Inventory"
+msgstr "Inventář položek"
+
+#. i18n: keyword: ItemsInventorySearchTips
+msgid "<b>Search Tips:</b> Type one or more words to search an item in your game inventory. If you want to find an item called <b>Wilson Red Hat</b> you can either type <b>Wilson</b>, or <b>Hat</b>, or even <b>Wilson Hat</b>. The order of the search terms matters, this means you will find no results for the query \"Hat Wilson\" because the words are in different order. <b>Press Return</b> to submit the search. Delete the search terms and press Return again to reset the filters."
+msgstr "<b>Tipy pro vyhledávání:</b> Zadejte jedno nebo více slov pro vyhledání položky v herním inventáři. Pokud chcete najít položku s názvem <b>Wilson Red Hat</b>, můžete zadat buď <b>Wilson</b>, nebo <b>Hat</b>, nebo klidně <b>Wilson Hat</b>. Záleží na pořadí hledaných výrazů, to znamená, že při hledání „Hat Wilson“ nenajdete žádné výsledky, protože slova jsou v jiném pořadí."
+
+#. i18n: keyword: RemoveDuplicateItems
+msgid "Remove Duplicates"
+msgstr "Odstranit duplikáty"
+
+#. i18n: keyword: RemoveDuplicateItemsConfirmation
+msgid "Are you sure you want to remove all duplicates of this item and only keep one?"
+msgstr "Opravdu chcete odstranit všechny duplikáty této položky a ponechat pouze jednu?"
+
+#. i18n: keyword: RemoveDuplicateItemsQuantityToRemove
+msgid "Quantity to remove: "
+msgstr "Množství k odstranění: "
+
+#. i18n: keyword: RemoveDuplicateItemsToReceive
+msgid "You'll receive: "
+msgstr "Získáte: "
+
+#. i18n: keyword: RemoveDuplicateItemsReceiveNothing
+msgid "Nothing"
+msgstr "Nic"
+
+#. i18n: keyword: RemoveDuplicateItemsSuccess
+msgid "Duplicates Removed!"
+msgstr "Duplikáty odstraněny!"
+
+#. i18n: keyword: E_UNAVAILABLE_GAME_INVENTORY
+msgid "The game you selected does not have items."
+msgstr "Vybraná hra neobsahuje žádné předměty."
+
+#. i18n: keyword: PlayerInfo
+msgid "Player Info"
+msgstr "Informace o hráči"
+
+#. i18n: keyword: EnteredARGs
+msgid "Entered ARGs"
+msgstr "Zúčastněné ARGs"
+
+#. i18n: keyword: ParticipatedEvents
+msgid "Participated Events"
+msgstr "Zúčastněné akce"
+
+#. i18n: keyword: Download
+msgid "Download"
+msgstr "Stáhnout"
+
+#. i18n: keyword: GetKey
+msgid "Get Key"
+msgstr "Získejte klíč"
+
+#. i18n: keyword: Servers
+msgid "Servers"
+msgstr "servery"
+
+#. i18n: keyword: ServerNameDescription
+msgid "Adding a server here gives you an access token that allows you to run your own dedicated game instance."
+msgstr "Přidáním serveru zde získáte přístupový token, který vám umožní spustit si vlastní vyhrazenou herní instanci."
+
+#. i18n: keyword: NoServersDescription
+msgid "There are no servers associated to this game for your account."
+msgstr "K této hře nejsou pro váš účet přiřazeny žádné servery."
+
+#. i18n: keyword: AddNewServer
+msgid "Add New Server"
+msgstr "Přidat nový server"
+
+#. i18n: keyword: AddingServer
+msgid "Adding Server…"
+msgstr "Přidávání serveru…"
+
+#. i18n: keyword: GameServerWasGenerated
+msgid "The server was successfully created."
+msgstr "Server byl úspěšně vytvořen."
+
+#. i18n: keyword: DeleteGameServer
+msgid "Delete Game Server"
+msgstr "Smazat herní server"
+
+#. i18n: keyword: DeleteGameServerConfirmation
+msgid "Are you sure you want to delete this server:"
+msgstr "Jste si jistí, že chcete smazat tento server:"
+
+#. i18n: keyword: RemoveServer
+msgid "Delete"
+msgstr "Smazat"
+
+#. i18n: keyword: ConfigureServerTitle
+msgid "Configure Server"
+msgstr "Konfigurace serveru"
+
+#. i18n: keyword: ConfigureServerDescription
+msgid "The following form allows you to configure the settings for the game server. Depending on which operating system you have you also need to execute a few scripts. Please follow the instructions that correspond to your system: <a href='https://forums.kleientertainment.com/forums/topic/64212-dedicated-server-quick-setup-guide-windows/' target='_blank'>Windows</a> &mdash; <a href='https://forums.kleientertainment.com/forums/topic/64441-dedicated-server-quick-setup-guide-linux/' target='_blank'>Linux</a> &mdash; <a href='https://forums.kleientertainment.com/forums/topic/64687-dedicated-server-quick-setup-guide-mac-os-x/' target='_blank'>macOS</a>."
+msgstr "Následující formulář vám umožňí nakonfigurovat nastavení herního serveru. V závislosti na operačním systému, který používáte, je také nutné spustit několik skriptů. Postupujte prosím podle pokynů, které odpovídají vašemu systému: <a href='https://forums.kleientertainment.com/forums/topic/64212-dedicated-server-quick-setup-guide-windows/' target='_blank'>Windows</a> &mdash; <a href='https://forums.kleientertainment.com/forums/topic/64441-dedicated-server-quick-setup-guide-linux/' target='_blank'>Linux</a> &mdash; <a href='https://forums.kleientertainment.com/forums/topic/64687-dedicated-server-quick-setup-guide-mac-os-x/' target='_blank'>macOS</a>."
+
+#. i18n: keyword: ConfigureServerToken
+msgid "Server Token"
+msgstr "Token serveru"
+
+#. i18n: keyword: ConfigureServerGameMode
+msgid "Game Mode"
+msgstr "Herní režim"
+
+#. i18n: keyword: ConfigureServerSurvival
+msgid "Survival"
+msgstr "Přežití"
+
+#. i18n: keyword: ConfigureServerWilderness
+msgid "Wilderness"
+msgstr "Divočina"
+
+#. i18n: keyword: ConfigureServerEndless
+msgid "Endless"
+msgstr "Nekonečný"
+
+#. i18n: keyword: ConfigureServerMaximumPlayers
+msgid "Maximum Players"
+msgstr "Maximální počet hráčů"
+
+#. i18n: keyword: ConfigureServerPlaystyle
+msgid "Server Playstyle"
+msgstr "Herní styl"
+
+#. i18n: keyword: ConfigureServerPlaystyleRelaxed
+msgid "Relaxed"
+msgstr "Relaxace"
+
+#. i18n: keyword: ConfigureServerPlaystyleEndless
+msgid "Endless"
+msgstr "Nekonečný"
+
+#. i18n: keyword: ConfigureServerPlaystyleSurvival
+msgid "Survival"
+msgstr "Survival"
+
+#. i18n: keyword: ConfigureServerPlaystyleWilderness
+msgid "Wilderness"
+msgstr "Divočina"
+
+#. i18n: keyword: ConfigureServerPlaystyleLightsOut
+msgid "Lights Out"
+msgstr "Bez světla"
+
+#. i18n: keyword: ConfigureServerClusterName
+msgid "Cluster Name"
+msgstr "Název svazku"
+
+#. i18n: keyword: ConfigureServerClusterDescription
+msgid "Cluster Description"
+msgstr "Popis svazku"
+
+#. i18n: keyword: ConfigureServerClusterPassword
+msgid "Cluster Password"
+msgstr "Heslo svazku"
+
+#. i18n: keyword: ItemsInventoryTitle
+msgid "Your Items Inventory"
+msgstr "Váš inventář položek"
+
+#. i18n: keyword: ItemsDialogRarity
+msgid "Rarity:"
+msgstr "Vzácnost:"
+
+#. i18n: keyword: ItemsDialogRedeemed
+msgid "Redeemed:"
+msgstr "Uplatněno:"
+
+#. i18n: keyword: ItemsFilterRarity
+msgid "Rarity"
+msgstr "Vzácnost"
+
+#. i18n: keyword: RollbackDialogConfirmation
+msgid "Are you sure you want to rollback this transaction?"
+msgstr "Opravdu chcete tuto transakci vrátit zpět?"
+
+#. i18n: keyword: RollbackDialogNotEnoughCurrency
+msgid "You don't have enough currency for this rollback! You need another"
+msgstr "Nemáte dostatek prostředků pro toto navrácení! Budete potřebovat více."
+
+#. i18n: keyword: TransactionWillGain
+msgid "You will gain"
+msgstr "Získáte"
+
+#. i18n: keyword: TransactionWillLose
+msgid "You will lose"
+msgstr "Ztratíte"
+
+#. i18n: keyword: DownloadSettings
+msgid "Download Settings"
+msgstr "Nastavení stahování"
+
+#. i18n: keyword: UpcomingBetasTitle
+msgid "Testing of Upcoming Projects"
+msgstr "Testování připravovaných projektů"
+
+#. i18n: keyword: UpcomingBetasDescription
+msgid "You can register for testing alpha and beta projects in which you are interested. You will receive an email if you are accepted into one."
+msgstr "Můžete se zaregistrovat k testování alfa a beta projektů, o které máte zájem. Pokud budete do některého z nich přijati, obdržíte e-mail."
+
+#. i18n: keyword: BetaStatus
+msgid "Status:"
+msgstr "Stav:"
+
+#. i18n: keyword: BetaStartDate
+msgid "Start:"
+msgstr "Start:"
+
+#. i18n: keyword: BetaRegister
+msgid "Register"
+msgstr "Registrace"
+
+#. i18n: keyword: BetaRegistered
+msgid "Registered. We will notify you if you have been selected to participate in this test."
+msgstr "Registrováno. Pokud budete vybráni k účasti v tomto testu, budeme vás informovat."
+
+#. i18n: keyword: BetaAccepted
+msgid "Accepted"
+msgstr "Přijato"
+
+#. i18n: keyword: BetaRegistrationEnded
+msgid "Registration has ended"
+msgstr "Registrace byla ukončena"
+
+#. i18n: keyword: CommunityTranslations
+msgid "Translations"
+msgstr "Překlady"
+
+#. i18n: keyword: CommunityTranslationDisclaimer
+msgid "<a href='/community-translations'>This is an unofficial translation.</a>"
+msgstr "<a href='/community-translations'>Toto je neoficiální překlad.</a>"
+
+#. i18n: keyword: CommunityTranslationsDescription
+msgid "If you would like to add a new language or make corrections to the existing text <a href='https://github.com/kleientertainment/KleiAccountsLocale' target='_blank' rel='noopener noreferrer'>please visit the following link</a> and read the instructions of how to contribute to the translations of the website."
+msgstr "Pokud chcete přidat nový jazyk nebo opravit stávající text, <a href='https://github.com/kleientertainment/KleiAccountsLocale' target='_blank' rel='noopener noreferrer'>navštivte prosím následující odkaz</a> a přečtěte si pokyny, jak přispět k překladům webových stránek."
+
+#. i18n: keyword: RewardTitle
+msgid "Drops & Rewards (Beta)"
+msgstr "Dropy & Odměny (Beta)"
+
+#. i18n: keyword: RewardDescription
+msgid "Keep up to date and earn in-game rewards. We'll be adding new rewards from time to time, so check back often to see what's new! Use points to redeem items listed in the page below. Spools are useful inside the games."
+msgstr "Zůstaňte v obraze a sbírejte odměny ve hře. Čas od času budeme přidávat nové odměny, takže často kontrolujte co je nového! Použijte body k získání předmětů uvedených na stránce níže. Cívky jsou užitečné ve hrách."
+
+#. i18n: keyword: RewardLabel
+msgid "Reward"
+msgstr "Odměna"
+
+#. i18n: keyword: GiftCodeRedeemTitle
+msgid "Redeem a Gift Code"
+msgstr "Uplatnit dárkový kód"
+
+#. i18n: keyword: GiftCodeRedeemDesc
+msgid "If you have an item key or gift code, you can redeem it below."
+msgstr "Pokud máte klíč k předmětu nebo dárkový kód, můžete jej uplatnit níže."
+
+#. i18n: keyword: GiftCodeRedeemButton
+msgid "Redeem Code"
+msgstr "Uplatnit kód"
+
+#. i18n: keyword: RewardClaimButton
+msgid "Claim Reward"
+msgstr "Vyzvednou odměnu"
+
+#. i18n: keyword: RewardWasLinked
+msgid "Successfully Linked!"
+msgstr "Úspěšně propojeno!"
+
+#. i18n: keyword: RewardWasClaimed
+msgid "Successfully Claimed!"
+msgstr "Úspěšně vyzvednuto!"
+
+#. i18n: keyword: RewardWasRedeemed
+msgid "Successfully Redeemed!"
+msgstr "Úspěšně uplatněno!"
+
+#. i18n: keyword: PlayerOwnsAnotherItemRarity
+msgid "You already own a different rarity version of this item, are you sure you would like to redeem points for it? Please, visit the <a href='/account/game/inventory?game=DST'>game inventory</a> page for more information."
+msgstr "Již vlastníte jinou verzi a vzácnost této položky. Jste si jisti, že za ni chcete uplatnit body? Navštivte prosím <a href='/account/game/inventory?game=DST'>game inventory</a> pro více informací."
+
+#. i18n: keyword: RewardAlternative
+msgid "Alternative"
+msgstr "Alternativa"
+
+#. i18n: keyword: RewardPoints
+msgid "Klei Points"
+msgstr "Body Klei"
+
+#. i18n: keyword: RewardSpools
+msgid "Spools"
+msgstr "Cívky"
+
+#. i18n: keyword: RewardBolts
+msgid "Bolts of Cloth"
+msgstr "Role látky"
+
+#. i18n: keyword: RewardFilament
+msgid "Filament"
+msgstr "Vlákno"
+
+#. i18n: keyword: RewardPointsGlossary
+msgid "<b>Klei Points</b><br>Klei points are used to redeem in-game rewards from the Klei Rewards page."
+msgstr "<b>Body Klei</b><br>Body Klei se používají k uplatnění herních odměn na stránce Odměn Klei."
+
+#. i18n: keyword: RewardSpoolsGlossary
+msgid "<b>Spools</b><br>Spools are used to weave items in the Curio Cabinet in-game."
+msgstr "<b>Cívky</b><br>Cívky se používají ve hře ke tkaní předmětů v kabinetu kuriozit."
+
+#. i18n: keyword: RewardBoltsGlossary
+msgid "<b>Bolts of Cloth</b><br>(PlayStation and XBox only) In-game currency used to purchase skins and bundles from the in-game store."
+msgstr "<b>Role látky</b><br>(pouze PlayStation a XBox) Herní měna používaná k nákupu skinů a balíčků v herním obchodě."
+
+#. i18n: keyword: RewardNintendoBoltsGlossary
+msgid "<b>Bolts of Cloth</b><br>(Nintendo Switch Only) In-game currency used to purchase skins and bundles from the in-game store."
+msgstr "<b>Role látky</b><br>(pouze Nintendo Switch) Herní měna používaná k nákupu skinů a balíčků v herním obchodě."
+
+#. i18n: keyword: RewardFilamentGlossary
+msgid "<b>Filament</b> is used to print items in the Supply Closet in-game."
+msgstr "<b>Vlákno</b> se používá ve hře k tisku předmětů ve skladovací skříni."
+
+#. i18n: keyword: RewardPointsAbbreviation
+msgid "pts"
+msgstr "pts"
+
+#. i18n: keyword: RewardBoltsAbbreviation
+msgid "bolts"
+msgstr "role"
+
+#. i18n: keyword: RewardSpoolsAbbreviation
+msgid "spools"
+msgstr "cívky"
+
+#. i18n: keyword: RewardFilamentAbbreviation
+msgid "filament"
+msgstr "vlákno"
+
+#. i18n: keyword: RewardPointsMinutes
+msgid "min"
+msgstr "min"
+
+#. i18n: keyword: RewardBalance
+msgid "Current Balance"
+msgstr "Aktuální zůstatek"
+
+#. i18n: keyword: RewardNameTwitch
+msgid "Watch “Don’t Starve Together” on Twitch"
+msgstr "Sledujte „Don’t Starve Together“ na Twitchi"
+
+#. i18n: keyword: RewardNameDouyu
+msgid "Watch “Don’t Starve Together” on DouYu"
+msgstr "Sledujte „Don't Starve Together“ na DouYu"
+
+#. i18n: keyword: RewardNameBilibili
+msgid "Watch “Don’t Starve Together” on Bilibili"
+msgstr "Sledujte „Don't Starve Together“ na Bilibili"
+
+#. i18n: keyword: RewardNameYoutube
+msgid "Follow us on YouTube"
+msgstr "Sledujte nás na YouTube"
+
+#. i18n: keyword: RewardNameTwitter
+msgid "Follow us on Twitter"
+msgstr "Sledujte nás na Twitteru"
+
+#. i18n: keyword: RewardNameFacebook
+msgid "Follow us on Facebook"
+msgstr "Sledujte nás na Facebooku"
+
+#. i18n: keyword: RewardNameWechat
+msgid "Follow us on WeChat"
+msgstr "Sledujte nás na WeChatu"
+
+#. i18n: keyword: RewardNameInstagram
+msgid "Follow us on Instagram"
+msgstr "Sledujte nás na Instagramu"
+
+#. i18n: keyword: RewardNameNewsletter
+msgid "Subscribe to our newsletter"
+msgstr "Přihlaste se k odběru našich novinek"
+
+#. i18n: keyword: RewardNameMerge
+msgid "Merge Klei Accounts"
+msgstr "Sloučit účty Klei"
+
+#. i18n: keyword: RewardNameRedeemableCode
+msgid "Redeemable Code"
+msgstr "Uplatnitelné kódy"
+
+#. i18n: keyword: RewardMessageFacebook
+msgid "<a href='https://www.facebook.com/kleientertainment/' target='_blank'>Follow us on Facebook</a> to claim this reward."
+msgstr "<a href='https://www.facebook.com/kleientertainment/' target='_blank‘>Sledujte nás na Facebook</a> a získejte tuto odměnu."
+
+#. i18n: keyword: RewardMessageInstagram
+msgid "<a href='https://www.instagram.com/kleientertainment/' target='_blank'>Follow us on Instagram</a> to claim this reward."
+msgstr "<a href='https://www.instagram.com/kleientertainment/' target='_blank'>Sledujte nás na Instagramu </a> a získejte tuto odměnu. "
+
+#. i18n: keyword: RewardMessageNewsletter
+msgid "<a href='/account/settings#marketing-options' target='_blank'>Subscribe to our newsletter</a> to claim this reward."
+msgstr "<a href='/account/settings#marketing-options' target='_blank‘>Odebírejte naše novinky</a> a získejte tuto odměnu. "
+
+#. i18n: keyword: RewardMessagMissingEmail
+msgid "<a href='/account/settings' target='_blank'>Set your email address</a> to claim this reward."
+msgstr "<a href='/account/settings' target='_blank'>Nastavte svou emailovou adresu</a> a získejte tuto odměnu. "
+
+#. i18n: keyword: RewardMessageMerge
+msgid "<a href='/account/merge' target='_blank'>Merge an account</a> to claim this reward."
+msgstr "<a href='/account/merge' target='_blank‘>Slučte účty</a>, a získejte tuto odměnu. "
+
+#. i18n: keyword: RewardItemCost
+msgid "Cost"
+msgstr "Cena"
+
+#. i18n: keyword: RewardItemReedem
+msgid "Redeem"
+msgstr "Uplatnit"
+
+#. i18n: keyword: RewardItemReskins
+msgid "Reskins:"
+msgstr "Přeskinovat:"
+
+#. i18n: keyword: RewardLinkResultName
+msgid "Reward name:"
+msgstr "Název odměny:"
+
+#. i18n: keyword: RewardLinkClaimedOn
+msgid "Claimed on:"
+msgstr "Vyzvednuto dne:"
+
+#. i18n: keyword: RewardLinkResultTitle
+msgid "Reward Link"
+msgstr "Odkaz odměn"
+
+#. i18n: keyword: RewardLinkClaimSuccess
+msgid "Reward Link Claimed!"
+msgstr "Odkaz odměn byl vyzvednut!"
+
+#. i18n: keyword: RewardLinkAlreadyClaimed
+msgid "Reward Link Already Claimed!"
+msgstr "Odkaz odměn již byl vyzvednut!"
+
+#. i18n: keyword: RewardLinkResultDescriptionPoints
+msgid "<p>Congratulations!</p><p>You have found a valid reward link in the wild with <b>{{.Data.CurrencyAmount}} {{.Data.CurrencyName}}</b>.</p><p>Your balance will immediately update. Please refer to the \"User Transactions\" page to understand how this operation affected your account balance.</p>"
+msgstr "<p>Gratulujeme!</p><p>Našli jste platný odkaz na odměnu s <b>{{.Data.CurrencyAmount}} {{.Data.CurrencyName}}</b>.</p><p>Váš zůstatek se ihned aktualizuje. Pro pochopení, jak tato operace ovlivnila zůstatek na vašem účtu, se prosím obraťte na stránku „Uživatelské transakce“.</p>"
+
+#. i18n: keyword: RewardLinkResultDescriptionSpools
+msgid "<p>Congratulations!</p><p>You have found a valid reward link in the wild with <b>{{.Data.CurrencyAmount}} {{.Data.CurrencyName}}</b>.</p><p>You will now find it in game next time you play. Please refer to the \"User Transactions\" page to understand how this operation affected your account balance.</p>"
+msgstr "<p>Gratulujeme!</p><p>Našli jste platný odkaz na odměnu s <b>{{.Data.CurrencyAmount}} {{.Data.CurrencyName}}</b>.</p><p>Nyní jej najdete ve hře, až budete příště hrát. Pro pochopení, jak tato operace ovlivnila zůstatek na vašem účtu, se prosím obraťte na stránku „Uživatelské transakce“.</p>"
+
+#. i18n: keyword: RewardLinkResultDescriptionItem
+msgid "<p>Congratulations!</p><p>You have found a valid reward link in the wild for <b>{{.Data.ItemName}}</b>.</p><p>You will now find it in game next time you play. Please refer to the \"User Transactions\" page to understand how this operation affected your account inventory.</p>"
+msgstr "<p>Gratulujeme!</p><p>Našli jste platný odkaz na odměnu pro <b>{{.Data.ItemName}}</b>.</p><p>Nyní jej najdete ve hře, až budete příště hrát. Pro pochopení, jak tato operace ovlivnila zůstatek na vašem účtu, se prosím obraťte na stránku „Uživatelské transakce“.</p>"
+
+#. i18n: keyword: RewardLinkResultDescriptionDefault
+msgid "<p>Congratulations!</p><p>You have found a valid reward link in the wild.</p><p>Please refer to the \"User Transactions\" page to understand how this operation affected your account.</p>"
+msgstr "<p>Gratulujeme!</p><p>Našli jste platný odkaz na odměnu.</p><p>Pro pochopení, jak tato operace ovlivnila zůstatek na vašem účtu, se prosím obraťte na stránku „Uživatelské transakce“.</p>"
+
+#. i18n: keyword: E_INVALID_REFERRER
+msgid "Oops, it looks like this link has been accessed from the wrong location."
+msgstr "Jejda, vypadá to, že tento odkaz byl použit ze špatného místa."
+
+#. i18n: keyword: E_TRANSACTION_REPLAY
+msgid "Whoa! It looks like you already clicked this link before. You can only redeem this reward once."
+msgstr "Whoa! Vypadá to, že jste na tento odkaz již dříve kliknuli. Tuto odměnu můžete uplatnit pouze jednou."
+
+#. i18n: keyword: GiftRedemptionTitle
+msgid "Gift Redemption"
+msgstr "Vyplacení dárků"
+
+#. i18n: keyword: GiftRedemptionDescription
+msgid "Hello! It looks like you got an item key or gift code, would you like to redeem it now? Type in the code in the form below and we will grant you the item faster than you can blink <em>&mdash;unless you can blink very fast, in which case you should close your eyes for a few milliseconds&mdash;</em>"
+msgstr "Dobrý den! Vypadá to, že jste získali klíč k předmětu nebo dárkový kód. Chcete ho uplatnit hned teď? Zadejte kód do formuláře níže a my vám předmět poskytneme rychleji, než dokážete mrknout <em>&mdash;pokud tedy nedokážete mrkat velmi rychle, v takovém případě byste měli na několik milisekund zavřít oči&mdash;</em>"
+
+#. i18n: keyword: GiftRedemptionGoToValidation
+msgid "If you would like to check the validity of your code without redeeming it, you can go to the <a href='/account/validate-gift'>gift code validation page</a>."
+msgstr "Pokud chcete ověřit platnost svého kódu, aniž byste jej použili, můžete přejít na <a href='/account/validate-gift'>stránku pro ověření dárkového kódu</a>."
+
+#. i18n: keyword: GiftCodeLabel
+msgid "Enter Your Code"
+msgstr "Vložte svůj kód"
+
+#. i18n: keyword: GiftRedemptionSubmitButton
+msgid "Redeem Code"
+msgstr "Uplatnit kód"
+
+#. i18n: keyword: GiftRedemptionSuccess
+msgid "Congratulations! Redemption of gift code <b>{{ .Data.Code }}</b> was a success.</p><p>Delivery-time variable due to temporal portal anomalies. Klei is not responsible for emotional injuries caused by waiting. Gifts may result in bragging, unsuspected delight and/or enhanced gameplay experience."
+msgstr "Gratulujeme! Uplatnění dárkového kódu <b>{{ .Data.Code }}</b> proběhlo úspěšně.</p><p>Doba doručení se může lišit v důsledku anomálií časového portálu. Klei nenese odpovědnost za emocionální zranění způsobená čekáním. Dárky mohou vést ke chlubení se, netušenému potěšení a/nebo vylepšenému hernímu zážitku."
+
+#. i18n: keyword: GiftRedemptionAgainButton
+msgid "Click here to redeem another gift"
+msgstr "Klikněte zde pro uplatnění dalšího dárku"
+
+#. i18n: keyword: ValidateGiftTitle
+msgid "Gift Code Validation"
+msgstr "Ověření dárkového kódu"
+
+#. i18n: keyword: ValidateGiftDescription
+msgid "Use this page to check if your gift code is valid and has not been redeemed yet. This will NOT redeem the gift code. "
+msgstr "Na této stránce zkontrolujte, zda je váš dárkový kód platný a zda ještě nebyl uplatněn. Tímto se dárkový kód NEUPLATNÍ. "
+
+#. i18n: keyword: ValidateGiftSubmitButton
+msgid "Validate Code"
+msgstr "Ověřit kód"
+
+#. i18n: keyword: ValidateGiftAgainButton
+msgid "Click here to validate another code"
+msgstr "Klikněte zde pro ověření dalšího kódu"
+
+#. i18n: keyword: ValidateGiftInvalid
+msgid "<b>\"{{ .Data.Code }}\"</b> is not a valid code."
+msgstr "<b>\"{{ .Data.Code }}“</b> není platný kód."
+
+#. i18n: keyword: ValidateGiftRedeemed
+msgid "<b>\"{{ .Data.Code }}\"</b> has already been redeemed."
+msgstr "Kód <b>\"{{ .Data.Code }}“</b> již byl uplatněn."
+
+#. i18n: keyword: ValidateGiftValid
+msgid "<b>\"{{ .Data.Code }}\"</b> is a valid code and has not been redeemed yet."
+msgstr "<b>\"{{ .Data.Code }}“</b> je platný kód a dosud nebyl uplatněn."
+
+#. i18n: keyword: ViewTransactionsPage
+msgid "You can view all of your recent transactions <a href="/account/transactions">here</a>."
+msgstr "Všechny své nedávné transakce si můžete prohlédnout <a href=\"/account/transactions\">zde</a>."
+
+#. i18n: keyword: LP_STEAM_Username
+msgid "Steam username"
+msgstr "Uživatelské jméno Steamu"
+
+#. i18n: keyword: LP_EPIC_Username
+msgid "Epic Games username"
+msgstr "Uživatelské jméno Epic Games"
+
+#. i18n: keyword: LP_XBL_Username
+msgid "Xbox Network username"
+msgstr "Uživatelské jméno Xbox Network"
+
+#. i18n: keyword: LP_RAIL_Username
+msgid "WeGame username"
+msgstr "Uživatelské jméno WeGame"
+
+#. i18n: keyword: LP_NINTENDO_Username
+msgid "Nintendo username"
+msgstr "Uživatelské jméno Nintendo"
+
+#. i18n: keyword: LP_NETFLIX_Username
+msgid "Netflix username"
+msgstr "Uživatelské jméno Netflixu"
+
+#. i18n: keyword: MergeFailedTitle
+msgid "Account Merging Failed"
+msgstr "Sloučení účtů se nezdařilo"
+
+#. i18n: keyword: MergeFailedErrorDescription
+msgid "An error has occured while merging the following KUs:"
+msgstr "Při slučování následujících KU došlo k chybě:"
+
+#. i18n: keyword: MergeFailedSourceKU
+msgid "<b>Source KU:</b> {{ .Data.SourceKU }}"
+msgstr "<b>Zdroj KU:</b> {{ .Data.SourceKU }}"
+
+#. i18n: keyword: MergeFailedDestinationKU
+msgid "<b>Destination KU:</b> {{ .Data.DestinationKU }}"
+msgstr "<b>Cíl KU:</b> {{ .Data.DestinationKU }}"
+
+#. i18n: keyword: MergeFailedDescription
+msgid "You have been logged out of your account. Please <a href='http://support.klei.com/' target='blank_' rel='noopener noreferrer'>contact support</a> for further assistance. "
+msgstr "Byli jste odhlášeni ze svého účtu. Prosím <a href='http://support.klei.com/' target='blank_' rel='noopener noreferrer'>kontaktujte podporu</a>pro další asistenci "
+
+#. i18n: keyword: E_INVALID_CODE
+msgid "Item key or gift code is invalid."
+msgstr "Klíč položky nebo dárkový kód je neplatný."
+
+#. i18n: keyword: E_ALREADY_USED
+msgid "Item key or gift code has already been used."
+msgstr "Klíč položky nebo dárkový kód již byl použit."
+
+#. i18n: keyword: E_INVALID_PLATFORM
+msgid "The token used to redeem the gift code does not support the gaming platform you selected."
+msgstr "Token použitý k uplatnění dárkového kódu nepodporuje vámi vybranou herní platformu."
+
+#. i18n: keyword: E_INVALID_TOKENTYPE
+msgid "The token used to redeem the gift code has a different purpose."
+msgstr "Token použitý k uplatnění dárkového kódu má jiný účel."
+
+#. i18n: keyword: Facebook
+msgid "Facebook"
+msgstr "Facebook"
+
+#. i18n: keyword: Instagram
+msgid "Instagram"
+msgstr "Instagram"
+
+#. i18n: keyword: Twitch
+msgid "Twitch"
+msgstr "Twitch"
+
+#. i18n: keyword: Douyu
+msgid "Douyu"
+msgstr "Douyu"
+
+#. i18n: keyword: Bilibili
+msgid "Bilibili"
+msgstr "Bilibili"
+
+#. i18n: keyword: SupportTitle
+msgid "Submit a Support Request"
+msgstr "Odeslat žádost podpoře"
+
+#. i18n: keyword: SupportDescription
+msgid "Please enter the details of your request. A member of our support staff will respond as soon as possible."
+msgstr "Zadejte prosím podrobnosti ohledně vaší žádosti. Člen našeho týmu vám odpoví co nejdříve to půjde."
+
+#. i18n: keyword: SupportSuccess
+msgid "Your support request was successfully recorded. A member of our support staff will respond as soon as possible. Thank you for your patience."
+msgstr "Vaše žádost o podporu byla úspěšně zaznamenána. Člen našeho týmu vám odpoví co nejdříve to půjde. Děkujeme za vaši trpělivost."
+
+#. i18n: keyword: SupportName
+msgid "Name"
+msgstr "Jméno"
+
+#. i18n: keyword: SupportGame
+msgid "Game"
+msgstr "Hra"
+
+#. i18n: keyword: SupportCategory
+msgid "Category"
+msgstr "Kategorie"
+
+#. i18n: keyword: SupportAttachments
+msgid "Attachments"
+msgstr "Přílohy"
+
+#. i18n: keyword: SupportDetails
+msgid "Details"
+msgstr "Podrobnosti"
+
+#. i18n: keyword: SupportSubmit
+msgid "Submit"
+msgstr "Odeslat"
+
+#. i18n: keyword: E_ZENDESK_AUTH_PROBLEMS
+msgid "Could not authenticate you. Check your email address or register."
+msgstr "Nepodařilo se vás ověřit. Zkontrolujte svou emailovou adresu nebo se zaregistrujte."
+
+#. i18n: keyword: E_ZENDESK_EMAIL_IS_MISSING
+msgid "Please <a href='/account/settings'>associate a valid email address to your account</a>. Otherwise, we will not be able to reply to your support request."
+msgstr "Prosím <a href='/account/settings'>přiřaďte ke svému účtu platnou emailovou adresu</a>. Jinak nebudeme moci na vaši žádost o podporu odpovědět."
+
+#. i18n: keyword: E_ZENDESK_EMAIL_NOT_VERIFIED
+msgid "The support system is only open to players with a verified email address. Please go to “User Info”, and locate the “Verify” button under the “Preferences” panel."
+msgstr "Systém podpory je přístupný pouze hráčům s ověřenou emailovou adresou. Přejděte do sekce „Uživatelské informace“ a v panelu „Preferences“ vyhledejte tlačítko „Verify“."
+
+#. i18n: keyword: E_ZENDESK_COOLDOWN_TIME
+msgid "You already submitted a support request a few minutes ago. Please wait a few minutes to give us time to reply to you and other users."
+msgstr "Žádost o podporu jste již před několika minutami odeslali. Počkejte prosím několik minut, abychom vám a ostatním uživatelům mohli odpovědět."
+
+#. i18n: keyword: E_ZENDESK_USER_HAS_ALREADY_BEEN_TAKEN
+msgid "It looks like your email address has already been used to create a support identifier with a different Klei account. We can not create duplicate support accounts, so you will need to log in using your secondary Klei account to send a support ticket."
+msgstr "Zdá se, že vaše emailová adresa již byla použita k vytvoření identifikátoru podpory s jiným účtem Klei. Nemůžeme vytvářet duplicitní účty podpory, takže se budete muset přihlásit pomocí svého sekundárního účtu Klei, abyste mohli odeslat tiket podpory."
+
+#. i18n: keyword: E_ZENDESK_INVALID_IAT_PARAMETER
+msgid "There was a problem establish a secure connection between Klei Entertainment and Zendesk. These errors are usually temporary, please wait five minutes and try again. If the issue persists, please send us an email instead."
+msgstr "Při navazování bezpečeného spojení mezi Klei Entertainment a Zendeskem došlo k problému. Tyto chyby jsou obvykle dočasné, počkejte prosím pět minut a zkuste to znovu. Pokud problém přetrvává, pošlete nám místo toho email."
+
+#. i18n: keyword: EmailAuthRequired
+msgid "Email Authentication Required. Please check your email and click the authentication link."
+msgstr "Vyžadováno ověření emailu. Zkontrolujte si prosím email a klikněte na odkaz pro ověření."
+
+#. i18n: keyword: EnterDOB
+msgid "Please Enter Your Date of Birth"
+msgstr "Zadejte prosím datum narození"
+
+#. i18n: keyword: VerifyAge
+msgid "Please verify your age to complete registration."
+msgstr "Pro dokončení registrace prosím ověřte svůj věk."
+
+#. i18n: keyword: ErrorDOBFormat
+msgid "Error - Date of Birth: Date of Birth Fields need to be entered in the correct format (DD/MM/YYYY)"
+msgstr "Chyba - Datum narození: Pole s datem narození musí být vyplněna ve správném formátu (DD/MM/RRRR)"
+
+#. i18n: keyword: ErrorTooYoung
+msgid "Whoa There, Whipper-Snapper. You need to be 13 years of age or older to register for an account."
+msgstr "Počkej, ty uličníku! Pro registraci účtu musíš být starší 13 let."
+
+#. i18n: keyword: EmailInvalid
+msgid "Invalid Email. Please check that the email address you entered is in the correct format. (Example name@email.com)"
+msgstr "Neplatný email. Zkontrolujte prosím, zda je zadaná emailová adresa ve správném formátu. (Příklad: jméno@email.com)"
+
+#. i18n: keyword: Error
+msgid "Error"
+msgstr "Chyba"
+
+#. i18n: keyword: NewAccount
+msgid "Create A New Account"
+msgstr "Vytvořit nový účet"
+
+#. i18n: keyword: EmailInfoText
+msgid "Your email address will be used to manage your account. We will send a confirmation email here as well."
+msgstr "Vaše emailová adresa bude použita ke správě vašeho účtu. Na tuto adresu vám také zašleme email s potvrzením."
+
+#. i18n: keyword: DOBInfoText
+msgid "Date of birth is required for age verification, security, and account recovery support."
+msgstr "Datum narození je vyžadováno pro ověření věku, zabezpečení a podporu obnovení účtu."
+
+#. i18n: keyword: EmailNewsletterText
+msgid "Get emails for major announcements, events and promotions. You may change this setting later."
+msgstr "Dostávejte emaily s důležitými oznámeními, událostmi a propagačními akcemi. Toto nastavení můžete později změnit."
+
+#. i18n: keyword: EULACheck
+msgid "Please review the EULA terms and agree by selecting the checkbox. You must agree with the EULA to continue."
+msgstr "Přečtěte si prosím podmínky smlouvy EULA a zaškrtněte políčko pro souhlas. Pro pokračování musíte s podmínkami smlouvy EULA souhlasit."
+
+#. i18n: keyword: ResendAccountInfo
+msgid "Re-send Account Activation email"
+msgstr "Znovu odeslat email pro aktivaci účtu"
+
+#. i18n: keyword: AwaitingVerification
+msgid "Your account has been created previously, but is still awaiting email verification.  Check your email account for a message sent from noreply@kleientertainment.com and click the verification link contained therein to complete your account registration.  Be sure to check your Spam or Junk folders if you can’t find the email."
+msgstr "Váš účet byl již dříve vytvořen, ale stále čeká na ověření emailem. Zkontrolujte svůj email, zda jste neobdržely zprávu odeslanou z adresy noreply@kleientertainment.com, a kliknutím na ověřovací odkaz v ní dokončete registraci účtu. Pokud email nemůžete najít, nezapomeňte zkontrolovat složky s nevyžádanou poštou."
+
+#. i18n: keyword: ResendVerification
+msgid "If you still can’t find the email, you can complete the form below to have the verification email re-sent.  You may use a different email address. Please double-check it for accuracy!"
+msgstr "Pokud email stále nemůžete najít, můžete vyplnit níže uvedený formulář a nechat si ověřovací email poslat znovu. Můžete použít i jinou emailovou adresu. Zkontrolujte prosím, zda je správná!"
+
+#. i18n: keyword: LoadingSteamProfile
+msgid "Loading Steam Profile…"
+msgstr "Načítání profilu Steam…"
+
+#. i18n: keyword: AOLNote
+msgid "NOTE: At this time AOL email addresses are experiencing issues receiving validation emails. If you are using an @aol email address, you may not receive your confirmation email until this issue is resolved. We recommend using an email address from another provider."
+msgstr "OZNÁMKA: Emailové adresy AOL mají v současné době problémy s přijímáním ověřovacích emailů. Pokud používáte emailovou adresu @aol, nemusíte potvrzovací email obdržet, dokud nebudou tyto problémy vyřešeny. Doporučujeme použít emailovou adresu od jiného poskytovatele."
+
+#. i18n: keyword: DOBUsage
+msgid "Date of birth (to verify your age)"
+msgstr "Datum narození (pro ověření vašeho věku)"
+
+#. i18n: keyword: EULAAgreement
+msgid "I agree to the <a href='https://www.kleientertainment.com/games/dont-starve/terms-of-service' target='_blank' rel='noopener noreferrer'>EULA</a>"
+msgstr "Souhlasím s <a href='https://www.kleientertainment.com/games/dont-starve/terms-of-service' target='_blank' rel='noopener noreferrer'>EULA</a>"
+
+#. i18n: keyword: PrivatePolicyAgreement
+msgid "By signing up, you are agreeing to our <a href='https://www.kleientertainment.com/privacy-policy' target='_blank' rel='noopener noreferrer'>Privacy Policy</a>"
+msgstr "Registrací souhlasíte s našimi <a href='https://www.kleientertainment.com/privacy-policy' target='_blank' rel='noopener noreferrer'>Zásadami ochrany osobních údajů</a>"
+
+#. i18n: keyword: KleiEntertainment
+msgid "Klei Entertainment"
+msgstr "Klei Entertainment"
+
+#. i18n: keyword: ErrorURLMalformed
+msgid "The URL you used to arrive here is malformed and missing required parameters."
+msgstr "URL adresa, kterou jste použili je chybná a nemá požadované parametry."
+
+#. i18n: keyword: UnableConnectSteam
+msgid "Failed to connect to Steam"
+msgstr "Nepodařilo se připojit ke Steamu"
+
+#. i18n: keyword: RevertAccountLimboTitle
+msgid "Account marked for deletion"
+msgstr "Účet označen ke smazání"
+
+#. i18n: keyword: RevertAccountLimboDescription
+msgid "Your account with User ID <b>{{ .Data.KU }}</b> has been marked for deletion and will be permanently unrecoverable within 30 days.<br>If you would like to recover your account, please press the \"Recover Account\" button."
+msgstr "Váš účet s uživatelským ID <b>{{ .Data.KU }}</b> byl označen ke smazání a po 30 dnech jej nebude možné obnovit.<br>Pokud chcete svůj účet obnovit, stiskněte tlačítko „Obnovit účet“."
+
+#. i18n: keyword: RevertAccountLimboConfirm
+msgid "Recover Account"
+msgstr "Obnovit účet"
+
+#. i18n: keyword: E_JSON_BAD_EOF
+msgid "The server was unable to read the data you submitted. Please try again later."
+msgstr "Server nemohl přečíst odeslaná data. Zkuste to prosím znovu později."
+
+#. i18n: keyword: E_AUTH_FAILURE
+msgid "The authentication information provided did not match an existing account."
+msgstr "Zadané ověřovací informace neodpovídaly existujícímu účtu."
+
+#. i18n: keyword: E_EMAIL_IN_USE
+msgid "The email address is already being used."
+msgstr "Emailová adresa je již používána"
+
+#. i18n: keyword: E_FAILED_SENDING_EMAIL
+msgid "There was a problem on the mail server. Please try again later."
+msgstr "Na mailovém serveru došlo k problému. Zkuste to prosím znovu později."
+
+#. i18n: keyword: E_FIELD_IN_USE
+msgid "That value is already in use by another account. Please use another value."
+msgstr "Tuto hodnotu již používá jiný účet. Použijte prosím jinou hodnotu."
+
+#. i18n: keyword: E_GAME_NOT_FOUND
+msgid "The game does not exists."
+msgstr "Hra neexistuje."
+
+#. i18n: keyword: E_REWARD_REPLAYED
+msgid "This reward has already been claimed, your balances have been updated!"
+msgstr "Tato odměna již byla vyzvednuta, vaše zůstatky byly aktualizovány!"
+
+#. i18n: keyword: E_INTERNAL_SERVER_ERROR
+msgid "Internal server error, try again in a few seconds."
+msgstr "Interní chyba serveru, zkuste to znovu za několik sekund."
+
+#. i18n: keyword: E_INVALID_HTTP_REFERER
+msgid "We are unable to verify the origin of the request, please close this page and start again."
+msgstr "Nemůžeme ověřit původ požadavku, zavřete prosím tuto stránku a začněte znovu."
+
+#. i18n: keyword: E_INVALID_DISPLAYNAME
+msgid "The user name chosen contained invalid characters."
+msgstr "Zvolené uživatelské jméno obsahovalo neplatné znaky."
+
+#. i18n: keyword: E_INVALID_EMAIL
+msgid "The email address is not valid. Please check that you entered it correctly."
+msgstr "Emailová adresa není platná. Zkontrolujte prosím, zda jste ji zadali správně."
+
+#. i18n: keyword: E_INVALID_EMAIL_BY_MAILGUN
+msgid "Your email address is valid. However, the third-party service that we use to send messages has blacklisted you, which means we will not be able to send verification codes, newsletters, promotions, announcements, and any other type of electronic message. Your Klei account will remain unverified, and you will lose access to some features, but you can still play our games. To fix this problem, you need to input a different email address."
+msgstr "Vaše emailová adresa je platná. Služba třetí strany, kterou používáme k odesílání zpráv, vás však zařadila na černou listinu, což znamená, že vám nebudeme moci zasílat ověřovací kódy, novinky, propagační akce, oznámení, ani jiné typy elektronických zpráv. Váš účet Klei zůstane neověřený a ztratíte přístup k některým funkcím, ale stále budete moct hrát naše hry. Pro vyřešení tohoto problému musíte zadat jinou emailovou adresu."
+
+#. i18n: keyword: E_INVALID_PASSWORD
+msgid "The password provided is invalid."
+msgstr "Zadané heslo je neplatné."
+
+#. i18n: keyword: E_INVALID_SESSION
+msgid "Session has expired, you have to log in once again."
+msgstr "Relace vypršela, musíte se znovu přihlásit."
+
+#. i18n: keyword: E_INVALID_SESSION_SAFARI
+msgid "Session has expired, you have to log in once again. <b>Are you using Safari?</b> If yes, please use an alternative web browser for now. <a href='https://webkit.org/tracking-prevention-policy/' target='_blank'>WebKit’s new Tracking Prevention Policy</a>, which is built in the newest versions of Safari, have inadvertently disabled the communication between the website and the back-end servers."
+msgstr "Relace vypršela, musíte se znovu přihlásit. <b>Používáte Safari?</b> Pokud ano, použijte prozatím alternativní webový prohlížeč. <a href='https://webkit.org/tracking-prevention-policy/' target='_blank'>Nové zásady prevence sledování WebKitu</a>, které jsou součástí nejnovějších verzí Safari, neúmyslně deaktivovaly komunikaci mezi webovou stránkou a back-endovými servery."
+
+#. i18n: keyword: E_STEAM_SERVICE_UNAVAILABLE
+msgid "The Steam service is unavailable."
+msgstr "Služba Steam není k dispozici."
+
+#. i18n: keyword: E_INVALID_STEAM_REQUEST
+msgid "Fail to authenticate your Steam account without an Internet connection."
+msgstr "Bez připojení k internetu se nepodařilo ověřit váš účet Steam."
+
+#. i18n: keyword: E_INVALID_STEAM_TICKET
+msgid "Fail to authenticate your Steam account. Please try again later."
+msgstr "Nepodařilo se ověřit váš účet Steam. Zkuste to prosím znovu později."
+
+#. i18n: keyword: E_INVALID_STEAMID
+msgid "The SteamID is not valid."
+msgstr "SteamID není platné."
+
+#. i18n: keyword: E_INVALID_DATE
+msgid "The date is invalid."
+msgstr "Datum je neplatné."
+
+#. i18n: keyword: E_INVALID_OAUTH_CODE
+msgid "The authorization code is invalid, try again."
+msgstr "Autorizační kód je neplatný, zkuste to znovu"
+
+#. i18n: keyword: E_INVALID_OAUTH_STATE
+msgid "The authorization state is invalid, try again."
+msgstr "Stav autorizace je neplatný, zkuste to znovu."
+
+#. i18n: keyword: E_INVALID_OAUTH_TOKEN
+msgid "The OAuth access token is missing, try again."
+msgstr "Chybí přístupový token OAuth, zkuste to znovu."
+
+#. i18n: keyword: E_KU_NOT_FOUND
+msgid "It was not possible to get a copy of the information associated to your user account."
+msgstr "Nebylo možné získat kopii informací spojených s vaším uživatelským účtem."
+
+#. i18n: keyword: E_INVALID_TOKEN
+msgid "The server token is not valid anymore."
+msgstr "Token serveru již není platný."
+
+#. i18n: keyword: E_EXPIRED_TOKEN
+msgid "The server token is not valid anymore because it has expired."
+msgstr "Token serveru již není platný, protože jeho platnost vypršela."
+
+#. i18n: keyword: E_BANNED
+msgid "Your account has been banned."
+msgstr "Váš účet byl zabanován"
+
+#. i18n: keyword: E_LOGIN_ERROR
+msgid "We cannot validate your credentials right now. Try again after a few minutes."
+msgstr "Vaše přihlašovací údaje momentálně nemůžeme ověřit. Zkuste to znovu za několik minut."
+
+#. i18n: keyword: E_LOGIN_ERROR_BANNED
+msgid "You are not allowed to log in with this account because it has been banned."
+msgstr "S tímto účtem se nemůžete přihlásit, protože byl zabanován."
+
+#. i18n: keyword: E_LOGIN_ERROR_DELETED
+msgid "Your account has been marked for deletion and will be permanently unrecoverable within 30 days. If you require further assistance please <a href='http://support.klei.com/' target='blank_' rel='noopener noreferrer'>contact support</a>."
+msgstr "Váš účet byl označen ke smazání a po 30 dnů jej nebude možné obnovit. Pokud potřebujete další asistenci, kontaktujte prosím <a href='http://support.klei.com/' target='blank_' rel='noopener noreferrer'>podporu</a>."
+
+#. i18n: keyword: E_LOGIN_ERROR_JWT_AUTH
+msgid "The authentication failed. The details have been sent to the administrators to investigate. Try again after a few minutes."
+msgstr "Ověření se nezdařilo. Podrobnosti byly odeslány administrátorům k prošetření. Zkuste to znovu za několik minut."
+
+#. i18n: keyword: E_LOGIN_ERROR_JWT_MISSING
+msgid "The platform you are coming from didn’t provide us with the code to validate your account."
+msgstr "Platforma, ze které přicházíte, nám neposkytla kód pro ověření vašeho účtu."
+
+#. i18n: keyword: E_LOGIN_ERROR_JWT_AUDIENCE
+msgid "The authentication code was generated for a different platform."
+msgstr "Ověřovací kód byl vygenerován pro jinou platformu."
+
+#. i18n: keyword: E_LOGIN_ERROR_FROM_XBOX
+msgid "Unable to log in with that account at this time. Please sign-in at Xbox.com to resolve the issue with your Xbox Network account."
+msgstr "V tuto chvíli se nelze s tímto účtem přihlásit. Chcete-li problém s účtem Xbox Network vyřešit, přihlaste se na Xbox.com."
+
+#. i18n: keyword: E_SESSION_ALREADY_EXISTS
+msgid "It appears you already have a valid session. If you want to login using a different gaming platform, please log out first."
+msgstr "Zdá se, že již máte platnou relaci. chcete-li se přihlásit pomocí jiné herní platformy, nejprve se prosím odhlaste."
+
+#. i18n: keyword: E_MISSING_DATA
+msgid "There’s not enough data to execute this action."
+msgstr "Pro provedení této akce není dostatek dat."
+
+#. i18n: keyword: E_MISSING_FIELD
+msgid "You must provide a Steam ID, user name, or email address."
+msgstr "Musíte zadat Steam ID, uživatelské jméno nebo emailovou adresu."
+
+#. i18n: keyword: E_MUST_VALIDATE_EMAIL
+msgid "The account has already been created, but is awaiting validation.  Check your email."
+msgstr "Účet již byl vytvořen, ale čeká na ověření. Zkontrolujte svůj email."
+
+#. i18n: keyword: E_EMAIL_ALREADY_SET
+msgid "The account already has an email set."
+msgstr "Účet už má nastavený email."
+
+#. i18n: keyword: E_NO_AUTH
+msgid "No authentication mechanism provided"
+msgstr "Nebyl poskytnut žádný ověřovací mechanismus"
+
+#. i18n: keyword: E_NO_EULA
+msgid "You must agree to the End User License Agreement in order to proceed."
+msgstr "Abyste mohli pokračovat, musíte souhlasit s licenční smlouvou pro koncové uživatele."
+
+#. i18n: keyword: E_NO_GAME_OWNERSHIP
+msgid "You do not appear to own the game."
+msgstr "Zdá se, že hru nevlastníte."
+
+#. i18n: keyword: E_NO_PASSWORD_RESET_CODE
+msgid "No password change request was make for your account."
+msgstr "Pro váš účet nebyla podána žádná žádost o změnu hesla."
+
+#. i18n: keyword: E_NOT_FOUND
+msgid "DisplayName / Email not found"
+msgstr "Zobrazované jméno / email nenalezen"
+
+#. i18n: keyword: E_PASSWORD_RESET_CODE_EXPIRED
+msgid "This password change request has expired. Please make a new request if you still require a new password."
+msgstr "Platnost této žádosti o změnu hesla vypršela. Pokud stále potřebujete nové heslo, odešlete prosím novou žádost."
+
+#. i18n: keyword: E_PASSWORD_RESET_CODE_MISMATCH
+msgid "Password code mismatch."
+msgstr "Neshoda kódu hesla."
+
+#. i18n: keyword: E_POST_DATA_STATUS
+msgid "Internal Server Error: The details has been sent to the Klei development team."
+msgstr "Interní chyba serveru: Podrobnosti byly odeslány vývojářskému týmu Klei."
+
+#. i18n: keyword: E_NO_SUPPORT_ENTRY
+msgid "There is no information about this event in our system logs."
+msgstr "V našich systémových záznamech nejsou o této události žádné informace."
+
+#. i18n: keyword: E_STEAM_USER_OFFLINE
+msgid "Steam user is offline."
+msgstr "Uživatel služby Steam je offline."
+
+#. i18n: keyword: E_STEAMID_IN_USE
+msgid "This Steam account is already in use."
+msgstr "Tento účet Steam je již používán."
+
+#. i18n: keyword: E_UNKNOWN_GAME
+msgid "The game is unknown."
+msgstr "Hra je neznámá."
+
+#. i18n: keyword: E_UNKNOWN_STEAMID
+msgid "The Steam ID was not recognized."
+msgstr "Steam ID nebylo rozpoznáno."
+
+#. i18n: keyword: E_USERNAME_TAKEN
+msgid "That user name is already in use by another account. Please choose another name."
+msgstr "Toto uživatelské jméno již používá jiný účet. Zvolte prosím jiné jméno."
+
+#. i18n: keyword: E_WHIPPERSNAPPER
+msgid "You must be at least 13 years old to register an account."
+msgstr "Pro registraci účtu musíte být starší 13 let."
+
+#. i18n: keyword: E_INVALID_BIRTHDAY
+msgid "Invalid date of birth, date must be in this format: YYYY-MM-DD"
+msgstr "Neplatné datum narození, datum musí být v tomto formátu: RRRR-MM-DD"
+
+#. i18n: keyword: E_TWITCH_NO_REFRESH_TOKEN
+msgid "Twitch refresh token is missing, please unlink and re-link your Twitch account and try again."
+msgstr "Chybí token pro obnovení Twitche. Odpojte prosím svůj Twitch účet, poté jej znovu propojte a zkuste znovu."
+
+#. i18n: keyword: E_TWITCH_BAD_REQUEST
+msgid "Twitch rejected the request to connect your Klei account; this is usually a temporary problem in Twitch authentication servers. Please <a href='/account/twitch/link'>try again</a> in a few minutes."
+msgstr "Twitch odmítl žádost o připojení vašeho účtu Klei; obvykle se jedná o dočasný problém na ověřovacích serverech Twitche. <a href='/account/twitch/link'>Zkuste to prosím znovu</a> za několik minut."
+
+#. i18n: keyword: E_TWITCH_DATA_CONFLICT
+msgid "Apparently you have already connected your game ID with another Twitch account. Open a new session in your web browser (using “Incognito” or “Private” mode, for example) and log in with the secondary Twitch account, visit the “Settings” page, then “Connections”, then disconnect the “Klei Entertainment” application. Finally, return to this page and try to connect your Twitch account again."
+msgstr "Zřejmě jste již propojili své herní ID s jiným účtem na Twitchi. Otevřete novou relaci ve webovém prohlížeči (například v režimu „Inkognito“ nebo „Soukromý“) a přihlaste se pomocí sekundárního účtu na Twitchi, přejděte na stránku „Nastavení“, poté na „Připojení“ a poté odpojte aplikaci „Klei Entertainment“. Nakonec se vraťte na tuto stránku a zkuste znovu propojit svůj účet Twitch."
+
+#. i18n: keyword: E_TWITCH_DELETED_SECRET
+msgid "Twitch is having problems verifying the credentials associated to our application. This usually happens when an internal service on Twitch infrastructure is having internal server errors. Please try again in a few minutes."
+msgstr "Twitch má problémy s ověřením přihlašovacích údajů spojených s naší aplikací. K tomu obvykle dochází, když interní služba v infrastruktuře Twitche má interní chybu serveru. Zkuste to prosím znovu za několik minut."
+
+#. i18n: keyword: E_TWITCH_BLACKLISTED
+msgid "The option to link a Twitch account with your Klei account has been removed. If you think this is a mistake, <a href='http://support.klei.com/customer/portal/emails/new' target='_blank' rel='noopener noreferrer'>please contact us</a>."
+msgstr "Možnost propojit účet Twitch s vaším účtem Klei byla odstraněna. Pokud se domníváte, že se jedná o chybu, <a href='http://support.klei.com/customer/portal/emails/new' target='_blank' rel='noopener noreferrer'>kontaktujte nás</a>."
+
+#. i18n: keyword: E_TWITCH_ALREADY_DISCONNECTED
+msgid "Your Klei account has already been disconnected from Twitch. If you believe the connection still exists, please <a href='https://www.twitch.tv/settings/connections' target='_blank' rel='noopener noreferrer'>visit your Twitch profile</a> and disconnect the “Klei Entertainment” app manually."
+msgstr "Váš účet Klei již byl od Twitche odpojen. Pokud se domníváte, že připojení stále existuje, <a href='https://www.twitch.tv/settings/connections' target='_blank' rel='noopener noreferrer'>navštivte svůj profil na Twitchi</a> a ručně odpojte aplikaci „Klei Entertainment“."
+
+#. i18n: keyword: E_TWITCH_INTERNAL_SERVER_ERROR
+msgid "Twitch servers are having problems processing this operation. Please wait a few minutes and try again."
+msgstr "Servery Twitch mají problémy se zpracováním této operace. Počkejte prosím několik minut a zkuste to znovu."
+
+#. i18n: keyword: E_UNAVAILABLE_GAME_SERVERS
+msgid "This game doesn’t support additional servers yet."
+msgstr "Tato hra zatím nepodporuje další servery."
+
+#. i18n: keyword: E_ALREADY_JOINED_BETA
+msgid "Your account is already registered for this beta."
+msgstr "Váš účet je již pro tuto beta verzi zaregistrován."
+
+#. i18n: keyword: E_NOT_ACTIVE_BETA
+msgid "The beta is not active anymore."
+msgstr "Beta verze již není aktivní."
+
+#. i18n: keyword: E_MISSING_BASE_GAME_FOR_BETA
+msgid "You must own the base game to participate in this test."
+msgstr "Pro účast v tomto testu musíte vlastnit základní hru.  "
+
+#. i18n: keyword: E_CANNOT_PARSE_FORM
+msgid "Your computer sent incorrect data to the server."
+msgstr "Váš počítač odeslal na server nesprávná data."
+
+#. i18n: keyword: E_STEAM_FORBIDDEN
+msgid "Your account has been temporarily blocked by Steam."
+msgstr "Váš účet byl dočasně zablokován službou Steam."
+
+#. i18n: keyword: E_STEAM_INTERNAL_SERVER_ERROR
+msgid "Steam servers are currently offline."
+msgstr "Servery služby Steam jsou momentálně offline."
+
+#. i18n: keyword: E_STEAM_INVALID_RETURN_TO
+msgid "Steam redirected you to the incorrect URL, we cannot validate your credentials here. Please clear your web browser cache and cookies, and try to login one more time. If you require further assistance please <a href='http://support.klei.com/' target='blank_' rel='noopener noreferrer'>contact support</a>."
+msgstr "Steam vás přesměroval na nesprávnou URL adresu, zde nemůžeme ověřit vaše přihlašovací údaje. Vymažte prosím mezipaměť a soubory cookie vašeho webového prohlížeče a zkuste se přihlásit znovu. Pokud potřebujete další asistenci, kontaktujte prosím <a href='http://support.klei.com/' target='blank_' rel='noopener noreferrer'>podporu</a>."
+
+#. i18n: keyword: E_STEAM_PLAYER_SUMMARY_FORBIDDEN
+msgid "Steam prevented us from showing your profile information."
+msgstr "Steam nám zabránil zobrazit informace o vašem profilu."
+
+#. i18n: keyword: E_STEAM_PLAYER_SUMMARY_TOO_MANY_REQUESTS
+msgid "We are unable to show your profile information because your computer is sending too many requests to Steam."
+msgstr "Nemůžeme zobrazit informace o vašem profilu, protože váš počítač odesílá do služby Steam příliš mnoho požadavků."
+
+#. i18n: keyword: E_STEAM_PLAYER_SUMMARY_INTERNAL_SERVER_ERROR
+msgid "Steam servers are unavailable at the moment."
+msgstr "Servery služby Steam jsou momentálně nedostupné."
+
+#. i18n: keyword: E_STEAM_E502_L3
+msgid "Steam servers are unavailable at the moment. This usually happens during the first and second hours after a big sale. Please, contact the Steam customer support team for further assistance."
+msgstr "Servery služby Steam jsou momentálně nedostupné. Obvykle se to stává během první a druhé hodiny po velkém výprodeji. Pro další asistenci prosím kontaktujte tým zákaznické podpory Steam."
+
+#. i18n: keyword: E_STEAM_BROKEN_FEATURE_WARNING
+msgid "It appears you are viewing this web page using Steam In-Game Browser. Unfortunately, some features in this website do not work very well in this environment. If you have problems using this feature please consider using a regular web browser outside of Steam."
+msgstr "Zdá se, že si tuto webovou stránku prohlížíte pomocí herního prohlížeče Steam. Bohužel některé funkce tohoto webu v tomto prostředí nefungují správně. Pokud máte s používáním této funkce problémy, zvažte prosím použití běžného webového prohlížeče mimo Steam."
+
+#. i18n: keyword: E_OPENID_INVALID_MODE
+msgid "The previous website sent us invalid data. The OpenID “mode” parameter is invalid. Please start the login flow again."
+msgstr "Předchozí webová stránka nám odeslala neplatná data. Parametr „mode“ OpenID je neplatný. Spusťte prosím proces přihlášení znovu."
+
+#. i18n: keyword: E_OPENID_INVALID_RETURN_TO
+msgid "The previous website sent us invalid data. The OpenID “return_to” parameter is invalid. Please start the login flow again."
+msgstr "Předchozí webová stránka nám odeslala neplatná data. Parametr OpenID „return_to“ je neplatný. Spusťte prosím proces přihlášení znovu."
+
+#. i18n: keyword: E_OPENID_INVALID_NAMESPACE
+msgid "The previous website sent us invalid data. The OpenID “namespace” parameter is invalid. Please start the login flow again."
+msgstr "Předchozí webová stránka nám odeslala neplatná data. Parametr „namespace“ OpenID je neplatný. Spusťte prosím proces přihlášení znovu."
+
+#. i18n: keyword: E_OPENID_INVALID_SIGNATURE
+msgid "The previous website sent us invalid data. The signature of the verification request is invalid. Please start the login flow again."
+msgstr "Předchozí webová stránka nám odeslala neplatná data. Podpis žádosti o ověření je neplatný. Spusťte prosím proces přihlášení znovu."
+
+#. i18n: keyword: E_OPENID_ACCESS_DENIED
+msgid "Steam denied your login attempt. Steam servers may be offline, which usually causes problems with Klei Entertainment and Steam's communication bridge. Please, wait a couple of minutes and try again. If the problem persists, feel free to send a message to our <a href='https://support.klei.com/'>support team</a>."
+msgstr "Steam zamítl váš pokus o přihlášení. Servery služby Steamu mohou být offline, což obvykle způsobuje problémy s komunikačním mostem mezi Klei Entertainment a Steamem. Počkejte prosím několik minut a zkuste to znovu. Pokud problém přetrvává, neváhejte poslat zprávu našemu <a href='https://support.klei.com/'>týmu podpory</a>."
+
+#. i18n: keyword: E_STEAM_ID_IS_MISSING
+msgid "Steam identifier is missing. The game client did not provide all the information we need to authenticate your account. Please close the game and start again."
+msgstr "Chybí identifikátor Steamu. Herní klient neposkytl všechny informace potřebné k ověření vašeho účtu. Zavřete hru a spusťte ji znovu."
+
+#. i18n: keyword: E_STEAM_BROKEN_TICKET
+msgid "Steam ticket is invalid. The game client did not provide all the information we need to authenticate your account. Please close the game and start again."
+msgstr "Tiket Steamu je neplatný. Herní klient neposkytl všechny informace potřebné k ověření vašeho účtu. Zavřete hru a spusťte ji znovu."
+
+#. i18n: keyword: E_RAIL_ID_IS_MISSING
+msgid "Tencent Games identifier is missing. The game client did not provide all the information we need to authenticate your account. Please close the game and start again."
+msgstr "Chybí identifikátor Tencent Games. Herní klient neposkytl všechny informace potřebné k ověření vašeho účtu. Zavřete hru a spusťte ji znovu."
+
+#. i18n: keyword: E_RAIL_BROKEN_TICKET
+msgid "Tencent Games ticket is invalid. The game client did not provide all the information we need to authenticate your account. Please close the game and start again."
+msgstr "Tiket Tencent Games je neplatný. Herní klient neposkytl všechny informace potřebné k ověření vašeho účtu. Zavřete hru a spusťte ji znovu."
+
+#. i18n: keyword: E_RAIL_EXPIRED_TOKEN
+msgid "The access token has expired. Tencent is asking you to start the process again."
+msgstr "Platnost přístupového tokenu vypršela. Tencent vás žádá o zopakování procesu."
+
+#. i18n: keyword: E_RAIL_GATEWAY_TIMEOUT
+msgid "Tencent’s user authentication service is not available right now. Please <a href='/login'>try again</a> in a few minutes."
+msgstr "Služba ověřování uživatelů společnosti Tencent momentálně není k dispozici. Zkuste to prosím <a href='/login'>znovu</a> za několik minut."
+
+#. i18n: keyword: E_DOUYU_ALREADY_BINDED_TO_KU
+msgid "Your Douyu account is already linked with a Klei User ID."
+msgstr "Váš účet Douyu je již propojen s uživatelským ID Klei."
+
+#. i18n: keyword: E_DOUYU_ALREADY_DISCONNECTED
+msgid "Your Klei account has already been disconnected from Douyu. If you believe the connection still exists, please <a href='https://www.douyu.com/member/cp' target='_blank' rel='noopener noreferrer'>visit your Douyu profile</a> and disconnect the “Klei Entertainment” app manually."
+msgstr "Váš účet Klei již byl od Douyu odpojen. Pokud se domníváte, že propojení stále existuje, <a href='https://www.douyu.com/member/cp' target='_blank' rel='noopener noreferrer'>navštivte prosím svůj profil Douyu</a> a ručně odpojte aplikaci „Klei Entertainment“."
+
+#. i18n: keyword: E_DOUYU_GATEWAY_TIMEOUT
+msgid "Douyu servers (powered by Tengine) are currently unavailable. Please try again in a few minutes."
+msgstr "Servery Douyu (s technologií Tengine) jsou momentálně nedostupné. Zkuste to prosím znovu za několik minut."
+
+#. i18n: keyword: E_BILIBILI_ALREADY_BINDED_TO_KU
+msgid "Your Bilibili account is already linked with a Klei User ID."
+msgstr "Váš účet Bilibili je již propojen s uživatelským ID Klei."
+
+#. i18n: keyword: E_BILIBILI_ALREADY_DISCONNECTED
+msgid "Your Klei account has already been disconnected from Bilibili. If you believe the connection still exists, please <a href='https://www.bilibili.com/' target='_blank' rel='noopener noreferrer'>visit your Bilibili profile</a> and disconnect the “Klei Entertainment” app manually."
+msgstr "Váš účet Klei již byl od Bilibili odpojen. Pokud se domníváte, že propojení stále existuje, <a href='https://www.bilibili.com/' target='_blank' rel='noopener noreferrer'>navštivte prosím svůj profil Bilibili</a> a ručně odpojte aplikaci „Klei Entertainment“."
+
+#. i18n: keyword: E_BILIBILI_GATEWAY_TIMEOUT
+msgid "Bilibili servers (powered by Tengine) are currently unavailable. Please try again in a few minutes."
+msgstr "Servery Bilibili (s technologií Tengine) jsou momentálně nedostupné. Zkuste to prosím znovu za několik minut."
+
+#. i18n: keyword: E_INVALID_CSRF_TOKEN
+msgid "The form has expired, please go back, reload the page, and try again."
+msgstr "Platnost formuláře vypršela, vraťte se prosím zpět, obnovte stránku a zkuste to znovu."
+
+#. i18n: keyword: E_INVALID_USER_CONSENT
+msgid "Invalid user consent, you need to read the account deletion instructions very carefully."
+msgstr "Neplatný souhlas uživatele, pečlivě si přečtěte pokyny k odstranění účtu."
+
+#. i18n: keyword: E_INVALID_VERIFICATION_CODE
+msgid "Invalid verification code."
+msgstr "Neplatný ověřovací kód."
+
+#. i18n: keyword: E_INVALID_AUTH_PROVIDER
+msgid "The authorization provider was not detected. Please check if your web browser accepts cookies from this website, then go to the “Login” page and try one more time."
+msgstr "Poskytovatel autorizace nebyl nalezen. Zkontrolujte prosím, zda váš webový prohlížeč přijímá soubory cookies z této webové stránky, poté přejděte na stránku „Přihlášení“ a zkuste to znovu."
+
+#. i18n: keyword: E_CLIENT_TOKEN_HAS_EXPIRED
+msgid "Client login token has expired."
+msgstr "Platnost přihlašovacího tokenu klienta vypršela."
+
+#. i18n: keyword: E_CLIENT_TOKEN_INCORRECT_GAME
+msgid "Client login token was generated for a different game."
+msgstr "Přihlašovací token klienta byl vygenerován pro jinou hru."
+
+#. i18n: keyword: E_CLIENT_TOKEN_INCORRECT_PURPOSE
+msgid "Web page only supports client login tokens. The token you provided is seems to be valid but it was generated for a completely different thing."
+msgstr "Webová stránka podporuje pouze tokeny pro přihlášení klientů. Token, který jste poskytli, se zdá být platný, ale byl vygenerován pro jiný účel."
+
+#. i18n: keyword: E_OAUTH_ACCESS_DENIED
+msgid "Klei has not been granted permission to link your account. In order to proceed, you must allow Klei access to your account when prompted."
+msgstr "Klei nebylo uděleno oprávnění k propojení vašeho účtu. Abyste mohli pokračovat, musíte po zobrazení výzvy povolit Klei přístup k vašemu účtu"
+
+#. i18n: keyword: E_TWITTER_ALREADY_DISCONNECTED
+msgid "Your Klei account has already been disconnected from Twitter. If you believe the connection still exists, please <a href='https://twitter.com/settings/applications' target='_blank' rel='noopener noreferrer'>visit your Twitter profile</a> and disconnect the “Klei Accounts” app manually."
+msgstr "Váš účet Klei již byl od Twitteru odpojen. Pokud se domníváte, že propojení stále existuje, <a href='https://twitter.com/settings/applications' target='_blank' rel='noopener noreferrer'>navštivte prosím svůj profil na Twitteru</a> a ručně odpojte aplikaci „Klei Accounts“."
+
+#. i18n: keyword: E_GOOGLE_ALREADY_DISCONNECTED
+msgid "Your Klei account has already been disconnected from Google. If you believe the connection still exists, please <a href='https://myaccount.google.com/permissions' target='_blank' rel='noopener noreferrer'>visit your Google profile</a> and disconnect the “Klei Accounts” app manually."
+msgstr "Váš účet Klei již byl od Googlu odpojen. Pokud se domníváte, že propojení stále existuje, <a href='https://myaccount.google.com/permissions' target='_blank' rel='noopener noreferrer'>navštivte prosím svůj profil Google</a> a ručně odpojte aplikaci „Klei Accounts“."
+
+#. i18n: keyword: E_GOOGLE_NO_YOUTUBE_CHANNEL
+msgid "This Google account has no YouTube channel associated with it."
+msgstr "K tomuto účtu Google není přiřazen žádný kanál YouTube."
+
+#. i18n: keyword: E_FACEBOOK_ALREADY_DISCONNECTED
+msgid "Your Klei account has already been disconnected from Facebook. If you believe the connection still exists, please <a href='https://www.facebook.com/settings?tab=applications' target='_blank' rel='noopener noreferrer'>visit your Facebook profile</a> and disconnect the “Klei Accounts” app manually."
+msgstr "Váš účet Klei již byl od Facebooku odpojen. Pokud se domníváte, že propojení stále existuje, <a href='https://www.facebook.com/settings?tab=applications' target='_blank' rel='noopener noreferrer'>navštivte prosím svůj profil na Facebooku</a> a ručně odpojte aplikaci „Klei Accounts“."
+
+#. i18n: keyword: E_FACEBOOK_IS_UNAVAILABLE
+msgid "Facebook is unavailable right now. To process your request we need to pass some information to Facebook, but it seems their service is offline right now. Please wait a few minutes before trying again."
+msgstr "Facebook je momentálně nedostupný. Abychom mohli zpracovat váš požadavek, potřebujeme Facebooku předat nějaké informace, ale zdá se, že jejich služba je momentálně offline. Před dalším pokusem prosím počkejte několik minut."
+
+#. i18n: keyword: E_FACEBOOK_OAUTH_EXCEPTION
+msgid "An unexpected error has occurred on Facebook. Please retry your request later."
+msgstr "Na Facebooku došlo k neočekávané chybě. Zkuste prosím požadavek zopakovat později."
+
+#. i18n: keyword: E_FACEBOOK_CHECKPOINT_BLOCK
+msgid "Facebook stopped the process because there is an error validating access token: The user is enrolled in a blocking, logged-in checkpoint."
+msgstr "Facebook zastavil proces, protože došlo k chybě při ověřování přístupového tokenu: Uživatel je zaregistrován v blokujícím kontrolním přihlašovacím bodě."
+
+#. i18n: keyword: E_EPIC_GAMES_EXPIRED_TOKEN
+msgid "Unfortunately, the token we use to communicate with Epic Games has expired. You will need to login again to allow the system to get a new token."
+msgstr "Platnost tokenu, který používáme ke komunikaci s Epic Games, bohužel vypršela. Budete se muset znovu přihlásit, aby systém mohl získat nový token."
+
+#. i18n: keyword: E_NOT_ENOUGH_CURRENCY
+msgid "You do not have enough points to claim this item."
+msgstr "Nemáte dostatek bodů pro získání této položky."
+
+#. i18n: keyword: E_ALREADY_CLAIMED
+msgid "You already have claimed this reward."
+msgstr "Tuto odměnu jste již získal/a."
+
+#. i18n: keyword: E_UNKNOWN_LINK
+msgid "The link you have used is not valid. Please check the source of this link and try again."
+msgstr "Použitý odkaz není platný. Zkontrolujte prosím zdroj tohoto odkazu a zkuste to znovu."
+
+#. i18n: keyword: E_EXPIRED_LINK
+msgid "We're sorry but this reward is no longer active. Please follow us on social media and subscribe to our mailing list to get new rewards as we publish them."
+msgstr "Je nám líto, ale tato odměna již není aktivní. Sledujte nás na sociálních sítích a přihlaste se k odběru novinek, abyste dostávali nové odměny, jakmile je zveřejníme."
+
+#. i18n: keyword: E_DOUBLE_ROLLBACK
+msgid "This transaction has already been rolled back."
+msgstr "Tato transakce již byla vrácena zpět."
+
+#. i18n: keyword: E_UNSUPPORTED_FOR_ROLLBACK
+msgid "This transaction cannot be rolled back."
+msgstr "Tuto transakci nelze vrátit zpět."
+
+#. i18n: keyword: E_USER_NOT_QUALIFIED_FOR_CREATOR
+msgid "You currently do not meet the requirements for application to the Creator Program."
+msgstr "Momentálně nesplňujete požadavky pro přihlášení do programu pro tvůrce."
+
+#. i18n: keyword: E_CREATOR_INVALID_SELF_DESCRIPTION
+msgid "The self description field was either empty or exceeded the max character count."
+msgstr "Pole pro vlastní popis bylo buď prázdné, nebo překročilo maximální počet znaků."
+
+#. i18n: keyword: E_INVALID_YOUTUBE_CHANNELID
+msgid "Invalid YouTube channel ID"
+msgstr "Neplatné ID kanálu YouTube"
+
+#. i18n: keyword: E_INVALID_QUANTITY
+msgid "The quantity entered is invalid"
+msgstr "Zadané množství je neplatné"
+
+#. i18n: keyword: GameDropsEarned
+msgid "${dropInfo.GameName} drops earned"
+msgstr "Získané dropy ${dropInfo.GameName}"
+
+#. i18n: keyword: KleiWeekDropsTitle
+msgid "Klei Week ${currentWeek} Drops"
+msgstr "Týdenní Klei dropy ${currentWeek} "
+
+#. i18n: keyword: KleiWeekEndsIn
+msgid "Ends in ${weekCountdown}"
+msgstr "Končí za ${weekCountdown}"
+
+#. i18n: keyword: KleiWeekEnded
+msgid "Week ended"
+msgstr "Týden skončil"
+
+#. i18n: keyword: DropsDescription
+msgid "Earn the currently available drops by playing the respective games throughout the drop period."
+msgstr "Získejte aktuálně dostupné dropy hraním příslušných her během daného období."
+
+#. i18n: keyword: UserTransactions
+msgid "User Transactions"
+msgstr "Uživatelské transakce"
+
+#. i18n: keyword: UserTransactionsDescription
+msgid "Transactions associated with your account are listed below, newest first.<br>Transaction time is in UTC, not your local time."
+msgstr "Transakce spojené s vaším účtem jsou uvedeny níže, od nejnovějších.<br>Čas transakce je v UTC, nikoli ve vašem místním čase."
+
+#. i18n: keyword: PlatformName
+msgid "Platform Name"
+msgstr "Název platformy"
+
+#. i18n: keyword: FilterBy
+msgid "Filter by"
+msgstr "Filtrovat podle"
+
+#. i18n: keyword: AllTransactions
+msgid "All Transactions"
+msgstr "Všechny transakce"
+
+#. i18n: keyword: ThereAreNoTransactions
+msgid "There are no transactions."
+msgstr "Žádné transakce."
+
+#. i18n: keyword: TransactionRollback
+msgid "Rollback"
+msgstr "Vrátit zpět"
+
+#. i18n: keyword: TransactionTraded
+msgid "Traded:"
+msgstr "Obchodováno:"
+
+#. i18n: keyword: GiftingEventWeek
+msgid "Week"
+msgstr "Týden"
+
+#. i18n: keyword: GiftingEventGift
+msgid "Gift"
+msgstr "Dárek"
+
+#. i18n: keyword: CurrentBalanceForSpools
+msgid "Current Spools Balance"
+msgstr "Aktuální zůstatek cívek"
+
+#. i18n: keyword: CurrentBalanceForPoints
+msgid "Current Points Balance"
+msgstr "Aktuální zůstatek bodů"
+
+#. i18n: keyword: NewBalance
+msgid "New Balance:"
+msgstr "Nový zůstatek:"
+
+#. i18n: keyword: TXN_NOT_SUPPORTED
+msgid "Transaction Not Supported"
+msgstr "Transakce není podporována"
+
+#. i18n: keyword: TXN_CREATE_AN_ITEM
+msgid "Create An Item"
+msgstr "Vytvořit položku"
+
+#. i18n: keyword: TXN_INVENTORY_MERGE
+msgid "Account Merge"
+msgstr "Sloučení účtů"
+
+#. i18n: keyword: TXN_LINK_FOR_SPOOLS
+msgid "Link For Spools"
+msgstr "Odkaz pro cívky"
+
+#. i18n: keyword: TXN_LINK_FOR_POINTS
+msgid "Link For Points"
+msgstr "Odkaz pro body"
+
+#. i18n: keyword: TXN_LINK_FOR_ITEM
+msgid "Link For Item"
+msgstr "Odkaz na položku"
+
+#. i18n: keyword: TXN_QUEST_FOR_SPOOLS
+msgid "Quest For Spools"
+msgstr "Úkol pro cívky"
+
+#. i18n: keyword: TXN_QUEST_FOR_POINTS
+msgid "Quest For Points"
+msgstr "Úkol pro body"
+
+#. i18n: keyword: TXN_QUEST_FOR_BOLTS
+msgid "Quest For Bolts"
+msgstr "Úkol pro role"
+
+#. i18n: keyword: TXN_SPOOLS_FOR_ITEM
+msgid "Spools For Item"
+msgstr "Cívky za položku"
+
+#. i18n: keyword: TXN_FILAMENT_FOR_ITEM
+msgid "Filament For Item"
+msgstr "Vlákno za položku"
+
+#. i18n: keyword: TXN_POINTS_FOR_ITEM
+msgid "Points For Item"
+msgstr "Body za položku"
+
+#. i18n: keyword: TXN_BOLTS_FOR_ITEM
+msgid "Bolts For Item"
+msgstr "Role za položku"
+
+#. i18n: keyword: TXN_REFUND_PURCHASE
+msgid "Refund Purchase"
+msgstr "Vrácení nákupu"
+
+#. i18n: keyword: TXN_MARKET_LIST_ITEM
+msgid "Market List Item"
+msgstr "Položka nákupního seznamu"
+
+#. i18n: keyword: TXN_MARKET_PURCHASE
+msgid "Market Purchase"
+msgstr "Nákup na trhu"
+
+#. i18n: keyword: TXN_MARKET_ROLLBACK
+msgid "Market Rollback"
+msgstr "Vrácení trhu"
+
+#. i18n: keyword: TXN_ITEM_TRADE_LOSE
+msgid "Item Trade Lose"
+msgstr "Ztráta předmětu při obchodování"
+
+#. i18n: keyword: TXN_ITEM_TRADE_GAIN
+msgid "Item Trade Gain"
+msgstr "Zisk předmětu při obchodování"
+
+#. i18n: keyword: TXN_ITEM_FOR_SPOOLS
+msgid "Item For Spools"
+msgstr "Položka za cívky"
+
+#. i18n: keyword: TXN_ITEM_FOR_FILAMENT
+msgid "Item For Filament"
+msgstr "Položka za vlákno"
+
+#. i18n: keyword: TXN_ITEM_FOR_POINTS
+msgid "Item For Points"
+msgstr "Položka za body"
+
+#. i18n: keyword: TXN_TWITCH_ITEM_DROP
+msgid "Twitch Item Drop"
+msgstr "Twitch dropy"
+
+#. i18n: keyword: TXN_DOUYU_ITEM_DROP
+msgid "Douyu Item Drop"
+msgstr "Douyu dropy"
+
+#. i18n: keyword: TXN_BILIBILI_ITEM_DROP
+msgid "Bilibili Item Drop"
+msgstr "Bilibili dropy"
+
+#. i18n: keyword: TXN_DAILY_GIFT_ITEM
+msgid "Daily Gift Item"
+msgstr "Denní dárkový předmět"
+
+#. i18n: keyword: TXN_WEEKLY_GIFT_ITEM
+msgid "Weekly Gift Item"
+msgstr "Týdenní dárkový předmět"
+
+#. i18n: keyword: TXN_PURCHASEBOX_STEAM
+msgid "Shop Chest (Steam)"
+msgstr "Truhla obchodu (Steam)"
+
+#. i18n: keyword: TXN_PURCHASEBOX_TENCENT
+msgid "Shop Chest (Tencent Games)"
+msgstr "Truhla obchodu (Tencent Games)"
+
+#. i18n: keyword: TXN_PURCHASEBOX_CURRENCY
+msgid "Shop Chest (Currency)"
+msgstr "Truhla s penězi (měna)"
+
+#. i18n: keyword: TXN_PURCHASEBOX_STEAM_SKINDLC
+msgid "Shop Chest (Steam DLC)"
+msgstr "Truhla obchodu (Steam DLC)"
+
+#. i18n: keyword: TXN_PURCHASEBOX_RAIL_SKINDLC
+msgid "Shop Chest (WeGame DLC)"
+msgstr "Truhla (WeGame DLC)"
+
+#. i18n: keyword: TXN_CURRENCY_EXCHANGE
+msgid "Currency Exchange"
+msgstr "Směnárna"
+
+#. i18n: keyword: TXN_CONSUME_REDEEMABLE_CODE
+msgid "Consume Redeemable Code"
+msgstr "Použít uplatnitelný kód"
+
+#. i18n: keyword: TXN_SUPPORT_ISSUED_CURRENCY
+msgid "Klei Support Issued Currency"
+msgstr "Vydaná měna podporou Klei"
+
+#. i18n: keyword: TXN_SUPPORT_ISSUED_ITEM
+msgid "Klei Support Issued Item"
+msgstr "Vydaná položka podporou Klei"
+
+#. i18n: keyword: TXN_LORE_INTERACTION
+msgid "Lore Interaction"
+msgstr "Interakce s příběhem"
+
+#. i18n: keyword: TXN_TRADE_INN
+msgid "Trade Inn"
+msgstr "Obchodní hospoda"
+
+#. i18n: keyword: Marketable
+msgid "Marketable"
+msgstr "prodejný"
+
+#. i18n: keyword: Tradeable
+msgid "Tradeable"
+msgstr "Obchodovatelné"
+
+#. i18n: keyword: MismatchedKuTitle
+msgid "Mismatched User IDs"
+msgstr "Neshodující se uživatelská ID"
+
+#. i18n: keyword: LoginToAnotherAccount
+msgid "Login to another account"
+msgstr "Přihlaste se k jinému účtu"
+
+#. i18n: keyword: MismatchedKuDescription
+msgid "You are currently logged in as <b>{{ .Data.CurrentKU }}</b> but you are trying to access a link for user ID <b>{{ .Data.ExpectedKU }}</b>. Would you like to continue on your current account or login to another account?"
+msgstr "Aktuálně jste přihlášen jako <b>{{ .Data.CurrentKU }}<b>, ale pokoušíte se o přístup k odkazu pro ID uživatele <b>{{ .Data.ExpectedKU }}<b>. Chcete pokračovat ve svém aktuálním účtu, nebo se přihlásit k jinému účtu?"
+
+#. i18n: keyword: E_INSUFFICIENT_BOLTS_BALANCE
+msgid "Insufficient Bolts Balance. Please visit the <a href='/account/transactions'>transactions page</a> to verify that you have enough Bolts to proceed with this operation."
+msgstr "Nedostatečný zůstatek na účtu Rolí. Navštivte prosím <a href='/account/transactions'>stránku transakcí</a> a ověřte, zda máte dostatek Rolí k provedení této operace."
+
+#. i18n: keyword: E_INSUFFICIENT_SPOOLS_BALANCE
+msgid "Insufficient Spools Balance. Please visit the <a href='/account/transactions'>transactions page</a> to verify that you have enough Spools to proceed with this operation."
+msgstr "Nedostatečný zůstatek na účtu cívek. Navštivte prosím <a href='/account/transactions'>stránku transakcí</a> a ověřte, zda máte dostatek cívek k provedení této operace."
+
+#. i18n: keyword: E_INSUFFICIENT_POINTS_BALANCE
+msgid "Insufficient Points Balance. Please visit the <a href='/account/transactions'>transactions page</a> to verify that you have enough Points to proceed with this operation."
+msgstr "Nedostatečný zůstatek na účtu bodů. Navštivte prosím <a href='/account/transactions'>stránku transakcí</a> a ověřte, zda máte dostatek bodů k provedení této operace."
+
+#. i18n: keyword: E_INVALID_SELECTED_FILE_TYPE
+msgid "The file you selected is not allowed. Please select either a JPEG, GIF or PNG file."
+msgstr "Vybraný soubor není povolen. Vyberte prosím soubor JPEG, GIF nebo PNG."
+
+#. i18n: keyword: E_INVALID_SELECTED_FILE_SIZE
+msgid "The file you selected is too big. Please reduce the size to proceed with the upload."
+msgstr "Vybraný soubor je příliš velký. Pro pokračování v nahrání prosím zmenšete jeho velikost."
+
+#. i18n: keyword: E_FILE_SIZE_ZERO
+msgid "The file you selected has a size of zero bytes. Please try again with a different file."
+msgstr "Vybraný soubor má velikost nula bajtů. Zkuste to prosím znovu s jiným souborem."
+
+#. i18n: keyword: E_DID_NOT_AGREE_TO_FANART_EVENT_RULES
+msgid "Unfortunately, you can not participate in the event if you do not agree with the event rules."
+msgstr "Bohužel se akce nemůžete zúčastnit, pokud nesouhlasíte s pravidly akce."
+
+#. i18n: keyword: E_DID_NOT_AGREE_TO_FANART_EVENT_SHARE
+msgid "Unfortunately, you can not participate in the event if you do not agree to share your image."
+msgstr "Bohužel se akce nemůžete zúčastnit, pokud nesouhlasíte se sdílením svého obrázku."
+
+#. i18n: keyword: E_FANART_EVENT_USER_ALREADY_PARTICIPATED
+msgid "An administrator has already approved one of your submissions."
+msgstr "Administrátor již schválil jeden z vašich příspěvků."
+
+#. i18n: keyword: E_FANART_EVENT_REACHED_USER_SUBMISSIONS_LIMIT
+msgid "Thanks for the submission. Unfortunately, you seem to have reached the limit for this event. Please wait until the other requests are approved or rejected before attempting to send another one."
+msgstr "Děkujeme za odeslání. Zdá se, že jste bohužel dosáhli limitu pro tuto událost. Před odesláním další žádosti prosím počkejte, až budou ostatní žádosti schváleny nebo zamítnuty."
+
+#. i18n: keyword: E_FANART_EVENT_OPTIONAL_MESSAGE_IS_TOO_LONG
+msgid "Thanks for the submission and the message. Unfortunately, we need to enforce a limit of eighty (80) characters. Please try one more time with a shorter message."
+msgstr "Děkujeme za odeslání a zprávu. Bohužel musíme vynutit limit osmdesáti (80) znaků. Zkuste to prosím ještě jednou s kratší zprávou."
+
+#. i18n: keyword: E_FANART_EVENT_USER_BANNED
+msgid "Your previous submission has been banned and you are not allowed to make another submission."
+msgstr "Váš předchozí příspěvek byl zabanován a nemáte povolení odeslat další."
+
+#. i18n: keyword: FanartEventHalloweenRules
+msgid "<li>Prizes are not awarded for submissions this year.</li><li><strong>You must be at least 18 years old</strong> or have parental permission to submit.</li><li>The image <strong>must be your own</strong> and taken for the purpose of this submission.</li><li><strong>Photos MUST include a <em>handwritten</em> sign with \"Klei {{ .Data.EventTitle }}\" in it.</strong></li><li>No tricks for treats! You must \"try\" to have an interesting or funny costume or image.</li><li>If you don’t want to post a costume, cool. Post something else {{ .Data.EventTitle }} related <strong>that follows the other entry rules</strong>. An In-game Costume, Fan Art, <a href=\"https://forums.kleientertainment.com/forums/topic/122749-dont-starve-jack-o-lantern-stencils/\" target=\"_blank\">Jack o’ Lantern</a> or spooky scene.</li><li><strong>All images must be PG</strong> - any inappropriate images will be deleted and blocked from participating.</li><li>Costumes aren’t required to be related to Klei or Klei games, though they are encouraged!</li><li>As with any community submission, event rules are subject to change.</li><li>Participating submissions will be shared <a href=\"https://trickortreat.klei.com/View\">here</a> the following day.</li>"
+msgstr "<li>Letos se za zaslané práce neudělují ceny.</li><li><strong>Pro odevzdání musíte být starší 18 let</strong> nebo mít souhlas rodičů.</li><li>Obrázek <strong>musí být váš vlastní</strong> a pořízený pro účely tohoto zaslání.</li><li><strong>Fotografie MUSÍ obsahovat <em>ručně</em> psaný nápis s textem “Klei {{ .Data.EventTitle }}“.</strong></li><li>Žádné triky nebo zkratky! Musíte se „snažit“ o zajímavý nebo vtipný kostým či obrázek.</li><li>Pokud nechcete zveřejnit kostým, klidně zveřejněte něco jiného ​​{{ .Data.EventTitle }} Musí to ale souviset <strong>a splňovat ostatní pravidla pro zveřejňování příspěvků.</strong>. Herní kostým, Fan Art, <a href=\"https://forums.kleientertainment.com/forums/topic/122749-dont-starve-jack-o-lantern-stencils/\" target=\"_blank\">Jack o’ Lantern</a> nebo strašidelnou scénu. </li><li><strong>Všechny obrázky musí být PG</strong> – jakékoli nevhodné obrázky budou smazány a jejich účast bude zablokována.</li><li>Kostýmy nemusí souviset s Klei nebo hrami Klei, i když jsou vítány!</li><li>Stejně jako u jakéhokoli příspěvku od komunity se pravidla akce mohou změnit.</li><li>Zúčastněné příspěvky budou sdíleny <a href=\"https://trickortreat.klei.com/View\">zde</a> následující den.</li>"
+
+#. i18n: keyword: FanartEventConfirmResubmission
+msgid "You have already submitted an image. Are you sure you want to overwrite your previous submission?"
+msgstr "Obrázek už jste odeslali. Jste si jistí, že chcete předchozí příspěvek nahradit?"
+
+#. i18n: keyword: FanartEventStatusSubmissionID
+msgid "Submission ID:"
+msgstr "ID příspěvku:"
+
+#. i18n: keyword: FanartEventSubmissionSuccess
+msgid "Your picture has been recorded!"
+msgstr "Váš snímek byl nahrán!"
+
+#. i18n: keyword: FanartEventStatusSubmissionStatus
+msgid "Submission status:"
+msgstr "Stav příspěvku:"
+
+#. i18n: keyword: FanartEventStatusNoSubmission
+msgid "You have not submitted an image yet"
+msgstr "Zatím jste neodeslali žádný obrázek"
+
+#. i18n: keyword: FanartEventStatusKleiMessage
+msgid "Message from Klei:"
+msgstr "Zpráva od Klei:"
+
+#. i18n: keyword: FanartEventCheckStatus
+msgid "Already made a submission? Check the status of your submission <a href="https://accounts.klei.com/account/fanartevent/status">here</a>"
+msgstr "Už jste odeslali příspěvek? Zkontrolujte stav svého příspěvku <a href=\"https://accounts.klei.com/account/fanartevent/status\">zde</a>"
+
+#. i18n: keyword: FanartEventRulesLabel
+msgid "Event Rules:"
+msgstr "Pravidla akce:"
+
+#. i18n: keyword: FanartEventAgreeToRules
+msgid "I agree to abide by the event rules."
+msgstr "Souhlasím s dodržováním pravidel akce."
+
+#. i18n: keyword: FanartEventShareLabel
+msgid "Share Image?"
+msgstr "Sdílet obrázek?"
+
+#. i18n: keyword: FanartEventShareImage
+msgid "I agree to share my image and message publicly on the event page."
+msgstr "Souhlasím se sdílením svého obrázku a zprávy veřejně na stránce události."
+
+#. i18n: keyword: FanartEventMessageLabel
+msgid "Message"
+msgstr "Zpráva"
+
+#. i18n: keyword: FanartEventStatusApproved
+msgid "Approved"
+msgstr "Schváleno"
+
+#. i18n: keyword: FanartEventStatusRejected
+msgid "Rejected"
+msgstr "Odmítnuto"
+
+#. i18n: keyword: FanartEventStatusUnderReview
+msgid "Under review"
+msgstr "Probíhá kontrola"
+
+#. i18n: keyword: FanartEventStatusBanned
+msgid "Banned"
+msgstr "Zabanován"
+
+#. i18n: keyword: ReviewEULATitle
+msgid "Review End-User License Agreement and Terms of Service"
+msgstr "Prostudujte si licenční smlouvu koncových uživatelů a smluvní podmínky"
+
+#. i18n: keyword: ReviewEULADescription
+msgid "Hello <code>{{.Data.KU}}</code>,<br><br>Your account has been banned for violation of the End-User License Agreement or Terms of Service.<br><br>Please, read carefully and make a conscious decision whether you want continue participating in our community and playing our games or not."
+msgstr "Dobrý den <code>{{.Data.KU}}</code>,<br><br>Váš účet byl zabanován z důvodu porušení licenční smlouvy koncových uživatelů nebo smluvních podmínek služby.<br><br>Přečtěte si prosím pečlivě podmínky a vědomě se rozhodněte, zda se chcete i nadále účastnit naší komunity a hrát naše hry, či nikoli."
+
+#. i18n: keyword: ReviewEULAWarning
+msgid "Further violation of the terms of service may result in additional restrictions on your account such as temporary or permanent restriction from access to online services."
+msgstr "Další porušení smluvních podmínek služby může vést k dalším omezením vašeho účtu, jako je dočasné nebo trvalé omezení přístupu k online službám."
+
+#. i18n: keyword: E_REVIEW_EULA_REVIEWS_NOT_FOUND
+msgid "It looks like you did not review any of the End-User License Agreement and Terms of Service. Please, click on each link, read the information, and tick the checkboxes if you consciously agree with the terms of service."
+msgstr "Zdá se, že jste si nepřečetli žádnou z podmínek licenční smlouvy koncových uživatelů nebo smluvních podmínek. Klikněte prosím na jednotlivé odkazy, přečtěte si informace a zaškrtněte políčka, pokud s podmínkami služby vědomě souhlasíte."
+
+#. i18n: keyword: E_REVIEW_EULA_MISSING_REVIEWS
+msgid "It looks like you did not review all of the End-User License Agreement and Terms of Service. Please, visit the previous page, read the information, and tick the checkboxes if you consciously agree with the terms of service."
+msgstr "Zdá se, že jste si nepřečetli všechny licenční smlouvy koncových uživatelů nebo smluvní podmínky. Navštivte prosím předchozí stránku, přečtěte si informace a zaškrtněte políčka, pokud s podmínkami služby vědomě souhlasíte."
+
+#. i18n: keyword: E_USER_IS_NOT_BANNED
+msgid "Your account is not banned."
+msgstr "Váš účet není zabanován."
+
+#. i18n: keyword: E_USER_BAN_IS_NOT_REVERSIBLE
+msgid "The ban in your account is not reversible."
+msgstr "Ban na vašem účtu nelze vrátit zpět."
+
+#. i18n: keyword: E_INVALID_GOTO_URL
+msgid "Oh no! It looks like you clicked a broken link. You might need to authenticate again."
+msgstr "O ne! Vypadá to, že jste klikli na nefunkční odkaz. Možná se budete muset znovu ověřit."
